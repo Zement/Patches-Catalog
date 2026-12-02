@@ -46,7 +46,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/another-awful-kaizo-bros-wii.png",
+    "sha256": "ccc8efdd9bfde2d5a5dccee194d75a90db5c7795b31f0d91b301b8ed55cfa54b"
+   }
   },
   {
    "id": "a-new-kaizo-era-wip",
@@ -233,7 +237,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/autumn-super-mario-bros-wii.png",
+    "sha256": "81e2e02c53f8ae11523ed5163fe66d77dfbb64731dafce27190c3dc15970bce1"
+   }
   },
   {
    "id": "awesome-super-luigi-world-peaks",
@@ -708,7 +716,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/co-op-super-mario-bros-wii.png",
+    "sha256": "5c822252bbefecf58cc7af91072ecfe22f13fb2e6844cb6e88de7d9aa35733ed"
+   }
   },
   {
    "id": "coldpipes-colder-pipe-colors",
@@ -981,7 +993,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/deluxe-world-1-demo.png",
+    "sha256": "c205d2d446b30ced7faf3ad4be1433743dbe9704d7365ee22ce18d07618ca299"
+   }
   },
   {
    "id": "demo-super-mario-bros-wii-the-galaxy-travesy",
@@ -1069,7 +1085,11 @@
    },
    "listed": [
     "archive"
-   ]
+   ],
+   "icon": {
+    "path": "icons/depot-smbw-smdylan-edition-2024-latest.png",
+    "sha256": "2e0b06bec2256cbd68191903acff58f3603a676c4ba170e0df6beca989451dbf"
+   }
   },
   {
    "id": "devil-mario-winter-special",
@@ -1165,7 +1185,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/deximal-super-mario-bros-wii.png",
+    "sha256": "d0d0adf7c87f00e31046ce16141287e41a03343787b73e0b63cd6959b62784a9"
+   }
   },
   {
    "id": "epic-super-bowser-world",
@@ -1668,7 +1692,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/impostor.png",
+    "sha256": "6d539a2f036fc2ad1d845d076dc9ad0e5b81721aa405bbbad083453ebbb057f2"
+   }
   },
   {
    "id": "koopa-country",
@@ -1857,7 +1885,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/lucid-dream-mario-wii-escape-2-africa.png",
+    "sha256": "ee9d36c61866fdd705e09936ba8e905c53eb6802ddf9045153303df2d07bb1f2"
+   }
   },
   {
    "id": "luigi-s-quest",
@@ -2834,7 +2866,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/new-super-mario-alejogamer-extrem.png",
+    "sha256": "b5c29f62c174be8521491c4e1c7cffd00f54baf23509ca1ce6f5da50b6dfff8f"
+   }
   },
   {
    "id": "new-super-mario-bowser-invasion",
@@ -2894,7 +2930,11 @@
    },
    "listed": [
     "archive"
-   ]
+   ],
+   "icon": {
+    "path": "icons/new-super-mario-bros-and-the-8-worlds.png",
+    "sha256": "0164c03b14cc587d75e09483d2c3dd0e6d30eb72df77a0df6db6140d4e48c6e7"
+   }
   },
   {
    "id": "new-super-mario-bros-delta-unfinished",
@@ -3343,7 +3383,11 @@
    },
    "listed": [
     "archive"
-   ]
+   ],
+   "icon": {
+    "path": "icons/new-super-mario-bros-wii-legacy-demo.png",
+    "sha256": "f8f5038bfd14395f1486037c8bdba1873c68d5ad629c3bfa611e13e0fb0cd6d3"
+   }
   },
   {
    "id": "new-super-mario-bros-wii-relocated",
@@ -4078,7 +4122,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/newer-holiday-special-dx.png",
+    "sha256": "d7d64e0679708ce351cbd6aabd74d95384e739a95e4c061c8c5e26e674b02ddf"
+   }
   },
   {
    "id": "newer-smbw-the-ominous-bases-demo",
@@ -4416,7 +4464,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/newer-super-mario-crash-of-the-plane.png",
+    "sha256": "2a8b5c2d97d32d7911a49c041e3a1f3824e61049c6baa6e0b3b7eb753163de71"
+   }
   },
   {
    "id": "newer-super-mario-tourism-in-shimane",
@@ -4508,7 +4560,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/newer-wii-unlimited-edition-demo.png",
+    "sha256": "7984fb237f542b4a9701c81b5e7ec9981902bb8a389b1d1df150ede82442fd6e"
+   }
   },
   {
    "id": "newergem",
@@ -4882,7 +4938,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/nsmb-reimagined-on-wii-demo.png",
+    "sha256": "77a815b7e067c94734f02a6bd35bf0ec1007813cf6b5c1ccd6d4779bf425742d"
+   }
   },
   {
    "id": "nsmb-summer-sun-edition-demo",
@@ -4928,7 +4988,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/nsmb-summer-sun-edition-demo.png",
+    "sha256": "b8d651381a8afec97387912c0ac0564b4a7ab0ce5eb57b88bd306b1779f84d9a"
+   }
   },
   {
    "id": "nsmb2-1-1-remade-in-nsmbw",
@@ -5106,7 +5170,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/nsmbw-chaos-edition.png",
+    "sha256": "b78cace709e87559635a2fa413e0908b2acc2717b6d31a3d9f101d0a9b137e40"
+   }
   },
   {
    "id": "nsmbw-grand-star-mode",
@@ -5200,7 +5268,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/nsmbw-superstar-mode.png",
+    "sha256": "422f60244f586e7dfaae847cfb63b004f2333ccf0d33be9abaddcc02b1b0ed9d"
+   }
   },
   {
    "id": "nsmbw-the-green-stars",
@@ -5439,7 +5511,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/nsmbw-yoshi-tax-frauds-beta.png",
+    "sha256": "89375ae3951f7c478219af107a01db8efe63aff2d8a0e89d694c39beef42d45d"
+   }
   },
   {
    "id": "nsmbwcm",
@@ -5487,7 +5563,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/nsmbwcm.png",
+    "sha256": "498bfec1086ff38c11e754a3364575c592b31dcf40c6da9265eb06ef8bd45ba5"
+   }
   },
   {
    "id": "nsmbwer-plus",
@@ -5624,7 +5704,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/old-terrible-oiram-sistrs-u.png",
+    "sha256": "9d721481a4b83cc4005f7526d01f549a6ea7de768560bc5a12b9a7655ec440c6"
+   }
   },
   {
    "id": "oops-all-1-1",
@@ -5817,7 +5901,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/pseudo-super-mario-bros-wii-demo.png",
+    "sha256": "1dfdcb5f51eeda398d9b2e8cf612c0de9ee196b2ee5dbdd620a42676eaf13039"
+   }
   },
   {
    "id": "revised-super-mario-bros-wii",
@@ -6163,7 +6251,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/snowy-super-luigi-wii.png",
+    "sha256": "311b120216d08cf2531157930977c4b77371195912d06c0d4a65a78606a75bc7"
+   }
   },
   {
    "id": "snowy-super-mario-bros-wii-updated",
@@ -6457,7 +6549,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/summer-sun-2-sunset-time-demo.png",
+    "sha256": "1f609befcf2931b4386a7094a9137dd0a81187e87dd37919af4750420fb1d6ea"
+   }
   },
   {
    "id": "summer-super-mario-bros-wii",
@@ -6503,7 +6599,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/summer-super-mario-bros-wii.png",
+    "sha256": "c873e5b23a32863eec26279e282cec09145ad458f54474d525fa2bcce46b8714"
+   }
   },
   {
    "id": "sunnysmbw",
@@ -6641,7 +6741,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/super-luigi-and-the-golden-stars-demo.png",
+    "sha256": "459757fabcbdd0027ccd66357575f85ce4b5992c49b5d3570a564253e220e869"
+   }
   },
   {
    "id": "super-luigi-land-wii",
@@ -7068,7 +7172,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/super-mario-bros-sunset-demo.png",
+    "sha256": "f334c33e79275eec7748633309d50ec17b0ff91db7272051df83b07c474e4c8f"
+   }
   },
   {
    "id": "super-mario-codename-wonder",
@@ -7237,7 +7345,11 @@
    },
    "listed": [
     "gamebanana"
-   ]
+   ],
+   "icon": {
+    "path": "icons/super-mario-frontiers-demo.png",
+    "sha256": "7e52d15082e26dbe2f83a7691598d8abdf9887186045f1dfc247865d90d98285"
+   }
   },
   {
    "id": "super-mario-green-star-groove-demo-version-2",
