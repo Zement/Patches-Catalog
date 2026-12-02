@@ -29,8 +29,9 @@ DEFINITION_TYPES = ('in-mod', 'hosted', 'generated')
 #: "none"); its page in links when it has one
 CATEGORIES = ('mod', 'demo', 'base', 'ongoing')
 #: Where a mod is known from (`listed`): the Horizon wiki, the NSMB Hacking
-#: Domain and Horizon Discord servers, GitHub, the archive.org mirror
-LISTED = ('wiki', 'discord', 'github', 'archive')
+#: Domain and Horizon Discord servers, GitHub, the archive.org mirror,
+#: GameBanana's NSMBW mods
+LISTED = ('wiki', 'discord', 'github', 'archive', 'gamebanana')
 LENGTHS = ('short', 'medium', 'long', 'full', None)
 ID = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 SHA256 = re.compile(r'^[0-9a-f]{64}$')

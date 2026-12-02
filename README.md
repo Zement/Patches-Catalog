@@ -8,6 +8,19 @@ Reginald reads one file: [`catalog.json`](catalog.json). It is **generated** fro
 [`entries/`](entries) - one file per mod - by `scripts/build_catalog.py`, which runs
 on every push. Never edit `catalog.json` by hand.
 
+> **Every quarter: the update check.** Hosted copies do not update themselves.
+> On the 1st of January, April, July and October the *Upstream check* workflow
+> opens an issue, "Update check: hosted mods (YYYY-MM)", listing every hosted mod
+> whose author may have moved on, and every GameBanana mod with a newer file
+> there. Work through it and close it - the catalog is only as current as that
+> issue. Nothing is downloaded or changed by the workflow itself.
+>
+> The rule behind it: a mod is **linked directly** wherever Reginald can download
+> the zip itself (GitHub, GameBanana, SourceForge, archive.org - all with byte
+> ranges); everything else is **repacked as a zip and hosted here** as a release,
+> with its origin in `source.upstream`. The player is never sent to a web page to
+> download a mod.
+
 ## How a mod gets to the player
 
 Every entry answers two questions.
@@ -16,7 +29,7 @@ Every entry answers two questions.
 
 | Type | When | Download |
 |---|---|---|
-| `hosted` | Mods no longer worked on, Newer itself, and mods whose authors share them only where a program cannot download from (MEGA, Google Drive, GameBanana). A copy is published here as a release. | A release asset of this repository (or, for now, the old SourceForge catalog, or the archive.org mirror the Horizon wiki links: `source.host`). |
+| `hosted` | Mods no longer worked on, Newer itself, mods whose authors share them only where a program cannot download from (MEGA, Google Drive), and mods on GameBanana. | A release asset of this repository, or a host Reginald downloads from directly (`source.host`): the old SourceForge catalog, the archive.org mirror the Horizon wiki links, or GameBanana's own file (`source.page`, `metadata.gamebanana`). |
 | `linked-release` | Mods whose authors publish releases. | The author's own release asset. |
 | `linked-source` | Mods kept only as a repository (tags, no release files). | GitHub's archive of the pinned commit. |
 | `external` | Mods still worked on whose only download is a page a program cannot use (MEGA, Google Drive, a mod's own site). | The player downloads the file on `download.page`; Reginald installs it after checking it against `download.sha256`. |
@@ -26,6 +39,14 @@ A hosted copy of a mod whose author still works on it names the author's page
 the *Upstream check* workflow opens an issue listing the ones due; a new version is
 published with `scripts/publish_hosted.py`, and `scripts/check_upstream.py --mark <id>`
 records the check.
+
+A mod from GameBanana carries `metadata.gamebanana` (its mod and file ids) and is
+checked without anyone looking: GameBanana's API lists the mod's files, and one
+added after ours is a new version. A zip on GameBanana is linked directly
+(`download.url` is `https://gamebanana.com/dl/<file>`, checked against GameBanana's
+own `download.md5`); a .rar or .7z is repacked as a zip and hosted here, since
+Reginald installs zips only. GameBanana answers programs whose user agent is
+`Reginald` and refuses Python's own.
 
 A linked entry is **pinned** (`source.tag` / `source.commit`). The daily
 *Resolve linked mods* workflow looks for newer releases or tags and opens a pull
@@ -70,7 +91,8 @@ when it has none. When it is released, it becomes a normal entry. Every value in
 
 `listed`: where the mod is known from - `wiki` (the Horizon wiki's list of mods, or a
 page of its own there), `discord` (posted on the NSMB Hacking Domain or Horizon
-servers), `github`, `archive` (the archive.org mirror the wiki links). Reginald shows
+servers), `github`, `archive` (the archive.org mirror the wiki links), `gamebanana`
+(GameBanana's NSMBW mods, category 4392). Reginald shows
 these, with the kinds other than `mod`, as the mod's categories.
 
 ## Icons
