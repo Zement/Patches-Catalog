@@ -1,0 +1,46 @@
+{
+ "id": "summer-super-mario-bros-wii",
+ "name": "SUMMER Super Mario Bros. Wii",
+ "author": "SENZ_OFFICIAL",
+ "description": "SUMMERRRR !!",
+ "version": "1.0.0",
+ "revision": 1,
+ "date": "2026-08-07",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/701439"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1776836",
+  "size": 48569211,
+  "sha256": null,
+  "md5": "0e73fc3dfbaaec6851a62e4e403f614d",
+  "root": ""
+ },
+ "mod": {
+  "folder": "SUMMERSMBWii - V1.0.0/SUMMERSMBW",
+  "xml": "SUMMERSMBWii - V1.0.0/riivolution/SUMMERSMBW.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/SUMMERSMBW",
+  "stage": "./Stage",
+  "texture": "./Stage/Texture",
+  "code": "newer-custom",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 701439,
+   "file": 1776836
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

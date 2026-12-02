@@ -1,0 +1,46 @@
+{
+ "id": "snowy-super-luigi-wii",
+ "name": "Snowy Super Luigi. Wii",
+ "author": "Dread Modders",
+ "description": "Snowy Adventures With Luigi",
+ "version": "",
+ "revision": 1,
+ "date": "2025-02-20",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/576793"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1385901",
+  "size": 126829320,
+  "sha256": null,
+  "md5": "9795f2b1d055858a8ab87d59568da9f4",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Mod/SnowyLuigi",
+  "xml": "Mod/riivolution/SnowyLuigi.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/SnowyLuigi",
+  "stage": "./Stage",
+  "texture": "./Stage/Texture",
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 576793,
+   "file": 1385901
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

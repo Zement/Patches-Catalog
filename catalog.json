@@ -5541,6 +5541,52 @@
    }
   },
   {
+   "id": "snowy-super-luigi-wii",
+   "name": "Snowy Super Luigi. Wii",
+   "author": "Dread Modders",
+   "description": "Snowy Adventures With Luigi",
+   "version": "",
+   "revision": 1,
+   "date": "2025-02-20",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/576793"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1385901",
+    "size": 126829320,
+    "sha256": null,
+    "md5": "9795f2b1d055858a8ab87d59568da9f4",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Mod/SnowyLuigi",
+    "xml": "Mod/riivolution/SnowyLuigi.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/SnowyLuigi",
+    "stage": "./Stage",
+    "texture": "./Stage/Texture",
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 576793,
+     "file": 1385901
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "snowy-super-mario-bros-wii-updated",
    "name": "Snowy Super Mario Bros. Wii Updated",
    "author": "VioletNATP",
@@ -5828,6 +5874,52 @@
     "gamebanana": {
      "mod": 579657,
      "file": 1394820
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
+   "id": "summer-super-mario-bros-wii",
+   "name": "SUMMER Super Mario Bros. Wii",
+   "author": "SENZ_OFFICIAL",
+   "description": "SUMMERRRR !!",
+   "version": "1.0.0",
+   "revision": 1,
+   "date": "2026-08-07",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/701439"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1776836",
+    "size": 48569211,
+    "sha256": null,
+    "md5": "0e73fc3dfbaaec6851a62e4e403f614d",
+    "root": ""
+   },
+   "mod": {
+    "folder": "SUMMERSMBWii - V1.0.0/SUMMERSMBW",
+    "xml": "SUMMERSMBWii - V1.0.0/riivolution/SUMMERSMBW.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/SUMMERSMBW",
+    "stage": "./Stage",
+    "texture": "./Stage/Texture",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 701439,
+     "file": 1776836
     }
    },
    "listed": [
