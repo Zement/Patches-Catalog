@@ -89,13 +89,22 @@ def main():
         if not found:
             print('%s: no zip in the latest release' % entry['id'])
             continue
-        pin_before = (entry['source'].get('tag'), entry['source'].get('commit'), entry['download'].get('url'))
-        entry['source']['tag'] = found['tag']
+        # The pin is its tag and commit (and a release's file) - not how the
+        # address is spelled: the first entries had codeload.github.com/…/zip/<sha>,
+        # the resolver writes github.com/…/archive/<sha>.zip, the same archive,
+        # and every daily run "moved" them (Reply 7)
+        def pin(e):
+            return (e['source'].get('tag'), e['source'].get('commit'),
+                    e['download'].get('url') if kind == 'linked-release' else None)
+        pin_before = pin(entry)
+        if found['tag'] is not None or 'tag' in entry['source']:
+            entry['source']['tag'] = found['tag']
         if 'commit' in found:
             entry['source']['commit'] = found['commit']
-        entry['date'] = found['date']
-        entry['download'] = found['download']
-        moved = (entry['source'].get('tag'), entry['source'].get('commit'), entry['download']['url']) != pin_before
+        moved = pin(dict(entry, download=found['download'])) != pin_before
+        if moved:
+            entry['date'] = found['date']
+            entry['download'] = found['download']
         if moved:
             with open(path, 'w', encoding='utf-8', newline='\n') as f:
                 f.write(json.dumps(entry, indent=1, ensure_ascii=False) + '\n')

@@ -35,14 +35,19 @@ jobs:
             echo "Nothing moved."
             exit 0
           fi
-          branch="resolve/$(date -u +%Y-%m-%d)"
+          # One branch, one pull request: each run replaces what the open one
+          # proposes (it was one new pull request a day, each holding the last)
+          branch="resolve/linked"
+          title="Linked mods: new versions ($(date -u +%Y-%m-%d))"
+          body="Found by the daily resolver. Merging publishes these versions to Reginald. Updated by each run until merged."
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
           git add entries files
           git commit -m "chore: move linked mods to their latest releases"
           git push -f origin "$branch"
-          gh pr create --base main --head "$branch" \
-            --title "Linked mods: new versions ($(date -u +%Y-%m-%d))" \
-            --body "Found by the daily resolver. Merging publishes these versions to Reginald." \
-            || echo "A pull request for $branch is already open."
+          if [ -n "$(gh pr list --head "$branch" --state open --json number -q '.[0].number')" ]; then
+            gh pr edit "$branch" --title "$title" --body "$body"
+          else
+            gh pr create --base main --head "$branch" --title "$title" --body "$body"
+          fi
