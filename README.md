@@ -66,8 +66,12 @@ laid out by its entry: `mod.map` lists where its files go, `{"from": <path in th
 download>, "to": <disc path>}`. `to` is a file (`/Stage/08-03.arc`), a folder
 (`/Object`), or `/` for a game data root, of which only the game's own folders are
 taken (Stage, Object, Sound, Layout, EU, US...; not a `Stage_backup`). `mod.folder`
-is then a plain folder name, and Reginald writes the XML. Needs a Reginald that knows
-`mod.map` (E-c2).
+is then a plain folder name, and Reginald writes the XML.
+
+`reginald`: the oldest Reginald that can install the entry, as `"0.96.7"` - set on
+every entry that uses something newer builds added (`mod.map`, category `assets`).
+Reginald shows such an entry with "Needs Reginald 0.96.7" until it is updated; builds
+older than the field refuse it at install with a plain message, nothing downloaded.
 
 **Where the Reginald patch definition comes from** (`definition.type`):
 

@@ -58,6 +58,9 @@ def problems(entry, filename, ids):
         found.append('category: one of %s' % ', '.join(CATEGORIES))
     if entry.get('length') not in LENGTHS:
         found.append('length: one of %s, or null' % ', '.join(l for l in LENGTHS if l))
+    # The Reginald an entry needs (a format older builds cannot install)
+    if entry.get('reginald') is not None and not re.match(r'^\d+\.\d+\.\d+(-\d+)?$', str(entry['reginald'])):
+        found.append('reginald: a version, like "0.96.7"')
     listed = entry.get('listed', [])
     if not isinstance(listed, list) or any(l not in LISTED for l in listed):
         found.append('listed: a list of %s' % ', '.join(LISTED))
