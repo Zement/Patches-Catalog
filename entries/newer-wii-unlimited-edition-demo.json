@@ -1,0 +1,46 @@
+{
+ "id": "newer-wii-unlimited-edition-demo",
+ "name": "Newer Wii Unlimited Edition [DEMO]",
+ "author": "SuperMarioRen",
+ "description": "",
+ "version": "",
+ "revision": 1,
+ "date": "2026-04-20",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/671005"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1681342",
+  "size": 558293397,
+  "sha256": null,
+  "md5": "c868f027e69bc05aac1bcfd8981898f7",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Newer_W_UnlimitedEdition(DEMO)/NewerSMBW(UnlimitedEdition)DEMO",
+  "xml": "Newer_W_UnlimitedEdition(DEMO)/riivolution/NewerSMBW(UnlimitedEdition)DEMO.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/NewerSMBW(UnlimitedEdition)DEMO",
+  "stage": "Stages",
+  "texture": "Tilesets",
+  "code": "newer-custom",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 671005,
+   "file": 1681342
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

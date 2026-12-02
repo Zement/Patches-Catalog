@@ -1,0 +1,46 @@
+{
+ "id": "another-awful-kaizo-bros-wii",
+ "name": "(Another Awful) Kaizo Bros. Wii",
+ "author": "Acreator500",
+ "description": "My First NSMBW Mod! (Worlds 1&2)",
+ "version": "1.1",
+ "revision": 1,
+ "date": "2026-07-25",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/693386"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1764186",
+  "size": 217031189,
+  "sha256": null,
+  "md5": "ad662bf578f70947a5ee3e911171f6b4",
+  "root": ""
+ },
+ "mod": {
+  "folder": "AnotherAwfulKaizoMod/AAKaizoBrosWii/KaizoBrosWii",
+  "xml": "AnotherAwfulKaizoMod/AAKaizoBrosWii/riivolution/AAKaizoBros.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/KaizoBrosWii/Stage/",
+  "texture": "/KaizoBrosWii/Stage/Texture/",
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 693386,
+   "file": 1764186
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

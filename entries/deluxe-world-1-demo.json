@@ -1,0 +1,46 @@
+{
+ "id": "deluxe-world-1-demo",
+ "name": "Deluxe World 1 Demo",
+ "author": "Minion xjc-26",
+ "description": "Description:",
+ "version": "",
+ "revision": 1,
+ "date": "2024-01-06",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/488748"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1117118",
+  "size": 603419305,
+  "sha256": null,
+  "md5": "8ce2ab6634ebc0a36f0ba66a47494e52",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Deluxe World 1/DW1",
+  "xml": "Deluxe World 1/riivolution/DW1.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/DW1",
+  "stage": "Stages",
+  "texture": "Tilesets",
+  "code": "newer-1.30",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 488748,
+   "file": 1117118
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

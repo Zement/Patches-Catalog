@@ -1,0 +1,46 @@
+{
+ "id": "nsmb-summer-sun-edition-demo",
+ "name": "NSMB Summer Sun Edition Demo",
+ "author": "Gumball Es Castigado GoAnimate",
+ "description": "Description",
+ "version": "",
+ "revision": 1,
+ "date": "2024-02-05",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/494072"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1133959",
+  "size": 572330022,
+  "sha256": null,
+  "md5": "e35f114ae2333a620ca3dedb2b3a8613",
+  "root": ""
+ },
+ "mod": {
+  "folder": "NewSMBW Summer Sun Edition DEMO/NMSSE",
+  "xml": "NewSMBW Summer Sun Edition DEMO/riivolution/NMSSE.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/NMSSE",
+  "stage": "Stages",
+  "texture": "Tilesets",
+  "code": "newer-1.30",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 494072,
+   "file": 1133959
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

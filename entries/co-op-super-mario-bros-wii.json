@@ -1,0 +1,46 @@
+{
+ "id": "co-op-super-mario-bros-wii",
+ "name": "Co-op Super Mario Bros. Wii",
+ "author": "Team Comet",
+ "description": "The first two-player only NewSMBW hack!",
+ "version": "V1.0.2",
+ "revision": 1,
+ "date": "2026-02-25",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/655994"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1635756",
+  "size": 295013435,
+  "sha256": null,
+  "md5": "5f3e3419a14e510072d2450715dd9d5a",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Co-op Super Mario Bros. Wii [V1.0.2]/coop",
+  "xml": "Co-op Super Mario Bros. Wii [V1.0.2]/riivolution/coop.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/coop",
+  "stage": "Stages",
+  "texture": "Tilesets",
+  "code": "newer-custom",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 655994,
+   "file": 1635756
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

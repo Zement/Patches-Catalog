@@ -3,6 +3,52 @@
  "catalog": "https://raw.githubusercontent.com/Zement/Patches-Catalog/main/catalog.json",
  "entries": [
   {
+   "id": "another-awful-kaizo-bros-wii",
+   "name": "(Another Awful) Kaizo Bros. Wii",
+   "author": "Acreator500",
+   "description": "My First NSMBW Mod! (Worlds 1&2)",
+   "version": "1.1",
+   "revision": 1,
+   "date": "2026-07-25",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/693386"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1764186",
+    "size": 217031189,
+    "sha256": null,
+    "md5": "ad662bf578f70947a5ee3e911171f6b4",
+    "root": ""
+   },
+   "mod": {
+    "folder": "AnotherAwfulKaizoMod/AAKaizoBrosWii/KaizoBrosWii",
+    "xml": "AnotherAwfulKaizoMod/AAKaizoBrosWii/riivolution/AAKaizoBros.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/KaizoBrosWii/Stage/",
+    "texture": "/KaizoBrosWii/Stage/Texture/",
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 693386,
+     "file": 1764186
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "a-new-kaizo-era-wip",
    "name": "A New Kaizo Era WIP",
    "author": "",
@@ -144,6 +190,52 @@
    }
   },
   {
+   "id": "autumn-super-mario-bros-wii",
+   "name": "Autumn Super Mario Bros. Wii",
+   "author": "Senz_45",
+   "description": "Autumnal Season",
+   "version": "1.0.1",
+   "revision": 1,
+   "date": "2026-03-08",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/656867"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1642863",
+    "size": 160607521,
+    "sha256": null,
+    "md5": "9197066eda0c39e778dbdcd83ddb722b",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Autumn SMBW - V1.0.1/AutumnSMBW",
+    "xml": "Autumn SMBW - V1.0.1/riivolution/AutumnSMBW.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/AutumnSMBW",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-1.30",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 656867,
+     "file": 1642863
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "awesome-super-luigi-world-peaks",
    "name": "Awesome Super Luigi World peaks",
    "author": "daweegemain/Propellerman",
@@ -274,6 +366,52 @@
     "path": "icons/bowsers-new-recruit.png",
     "sha256": "1665427ee8404f1c8b7825bbc88a5bc8f92a9c1fa47b138de21993215f1a29b4"
    }
+  },
+  {
+   "id": "bupcraft-mod",
+   "name": "Bupcraft mod",
+   "author": "Bupcraft",
+   "description": "New Epic Super Ultimate 64 Minecrඞft.E",
+   "version": "1.5",
+   "revision": 1,
+   "date": "2024-07-26",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/523548"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1266862",
+    "size": 271374697,
+    "sha256": null,
+    "md5": "b898d50b7189eb0145ba790be957c219",
+    "root": ""
+   },
+   "mod": {
+    "folder": "bupcraft",
+    "xml": "Riivolution/NSMBWer+.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/bupcraft",
+    "stage": "Stage",
+    "texture": "Stage/Texture",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 523548,
+     "file": 1266862
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
   },
   {
    "id": "bupcraft-directors-cut",
@@ -573,6 +711,52 @@
    }
   },
   {
+   "id": "co-op-super-mario-bros-wii",
+   "name": "Co-op Super Mario Bros. Wii",
+   "author": "Team Comet",
+   "description": "The first two-player only NewSMBW hack!",
+   "version": "V1.0.2",
+   "revision": 1,
+   "date": "2026-02-25",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/655994"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1635756",
+    "size": 295013435,
+    "sha256": null,
+    "md5": "5f3e3419a14e510072d2450715dd9d5a",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Co-op Super Mario Bros. Wii [V1.0.2]/coop",
+    "xml": "Co-op Super Mario Bros. Wii [V1.0.2]/riivolution/coop.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/coop",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 655994,
+     "file": 1635756
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "coldpipes-colder-pipe-colors",
    "name": "Coldpipes - Colder Pipe Colors",
    "author": "Alexithink",
@@ -798,6 +982,98 @@
     "path": "icons/deluxe-mario-wii.png",
     "sha256": "b5c29f62c174be8521491c4e1c7cffd00f54baf23509ca1ce6f5da50b6dfff8f"
    }
+  },
+  {
+   "id": "deluxe-world-1-demo",
+   "name": "Deluxe World 1 Demo",
+   "author": "Minion xjc-26",
+   "description": "Description:",
+   "version": "",
+   "revision": 1,
+   "date": "2024-01-06",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/488748"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1117118",
+    "size": 603419305,
+    "sha256": null,
+    "md5": "8ce2ab6634ebc0a36f0ba66a47494e52",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Deluxe World 1/DW1",
+    "xml": "Deluxe World 1/riivolution/DW1.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/DW1",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-1.30",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 488748,
+     "file": 1117118
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
+   "id": "demo-super-mario-bros-wii-the-galaxy-travesy",
+   "name": "Demo Super Mario Bros Wii The Galaxy Travesy",
+   "author": "Fernis23227",
+   "description": "",
+   "version": "",
+   "revision": 1,
+   "date": "2026-08-05",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/700770"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1776701",
+    "size": 543614302,
+    "sha256": null,
+    "md5": "88d38842b7f0ab909ac70658728ff4f8",
+    "root": ""
+   },
+   "mod": {
+    "folder": "GalaxyTravesy (Demo)/GalaxyTravesy",
+    "xml": "GalaxyTravesy (Demo)/riivolution/GalaxyTravesy.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/GalaxyTravesy",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-1.30",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 700770,
+     "file": 1776701
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
   },
   {
    "id": "depot-smbw-smdylan-edition-2024-latest",
@@ -1296,6 +1572,52 @@
    },
    "listed": [
     "archive"
+   ]
+  },
+  {
+   "id": "impostor",
+   "name": "Impostor",
+   "author": "laupok",
+   "description": "One player is the impostor and has to kill other players with special abilities!",
+   "version": "1.3b",
+   "revision": 1,
+   "date": "2026-09-23",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/713882"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1824403",
+    "size": 407593733,
+    "sha256": null,
+    "md5": "5589ea0f70cf716e34800c95e2cc9701",
+    "root": ""
+   },
+   "mod": {
+    "folder": "NSMBImpostor",
+    "xml": "riivolution/NSMBImpostor.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/NSMBImpostor",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 713882,
+     "file": 1824403
+    }
+   },
+   "listed": [
+    "gamebanana"
    ]
   },
   {
@@ -3270,6 +3592,52 @@
    }
   },
   {
+   "id": "newer-binary-mario-demo",
+   "name": "Newer Binary Mario DEMO",
+   "author": "810beast",
+   "description": "A new adventure begins now",
+   "version": "",
+   "revision": 1,
+   "date": "2023-08-28",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/465362"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1046080",
+    "size": 574225804,
+    "sha256": null,
+    "md5": "138330d5b67c0594a7dd988a0306b871",
+    "root": ""
+   },
+   "mod": {
+    "folder": "NewerBinary",
+    "xml": "riivolution/NewerBinary.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/NewerBinary",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 465362,
+     "file": 1046080
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "newer-evolution-mbw",
    "name": "Newer Evolution MBW",
    "author": "mrmile",
@@ -3413,6 +3781,98 @@
     "path": "icons/newer-holiday-special.png",
     "sha256": "f399b50e06d6a131a7365b1bb6679c011eb9e26c8670b9bd9123ced36cedaf1a"
    }
+  },
+  {
+   "id": "newer-holiday-special-dx",
+   "name": "Newer Holiday Special DX",
+   "author": "Senz_45",
+   "description": "Merry Christmas",
+   "version": "1.0.1",
+   "revision": 1,
+   "date": "2024-12-16",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/562388"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1342579",
+    "size": 112461732,
+    "sha256": null,
+    "md5": "0f909e551342067cb62d4941bb32cdf5",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Newer Holiday Special DX/XmasNewer",
+    "xml": "Newer Holiday Special DX/riivolution/XmasNewer.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/XmasNewer",
+    "stage": "Stage",
+    "texture": "Stage/Texture",
+    "code": "loader",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 562388,
+     "file": 1342579
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
+   "id": "newer-smbw-the-ominous-bases-demo",
+   "name": "Newer SMBW: The Ominous Bases (Demo)",
+   "author": "ArtDevice",
+   "description": "Is this the Base Mod? (Demo)",
+   "version": "0.1",
+   "revision": 1,
+   "date": "2025-03-25",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/583811"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1407482",
+    "size": 525617305,
+    "sha256": null,
+    "md5": "3feb9ea6480099bdeeca22597920a5f5",
+    "root": ""
+   },
+   "mod": {
+    "folder": "NewerSMBW",
+    "xml": "riivolution/NewerSMBW.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/NewerSMBW",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 583811,
+     "file": 1407482
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
   },
   {
    "id": "newer-summer-sun",
@@ -3705,6 +4165,52 @@
    }
   },
   {
+   "id": "newer-wii-unlimited-edition-demo",
+   "name": "Newer Wii Unlimited Edition [DEMO]",
+   "author": "SuperMarioRen",
+   "description": "",
+   "version": "",
+   "revision": 1,
+   "date": "2026-04-20",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/671005"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1681342",
+    "size": 558293397,
+    "sha256": null,
+    "md5": "c868f027e69bc05aac1bcfd8981898f7",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Newer_W_UnlimitedEdition(DEMO)/NewerSMBW(UnlimitedEdition)DEMO",
+    "xml": "Newer_W_UnlimitedEdition(DEMO)/riivolution/NewerSMBW(UnlimitedEdition)DEMO.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/NewerSMBW(UnlimitedEdition)DEMO",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 671005,
+     "file": 1681342
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "newergem",
    "name": "NewerGEM",
    "author": "Developers-Collective",
@@ -3939,6 +4445,52 @@
    }
   },
   {
+   "id": "nightmare-mario-wii",
+   "name": "Nightmare Mario Wii",
+   "author": "Mayro",
+   "description": "Oh no.",
+   "version": "",
+   "revision": 1,
+   "date": "2024-10-11",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/547773"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1296931",
+    "size": 65929018,
+    "sha256": null,
+    "md5": "e0e3d891403e76faa1647035bbcd5bfb",
+    "root": ""
+   },
+   "mod": {
+    "folder": "NightmareMario",
+    "xml": "riivolution/NightmareMario.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/NightmareMario/Stage/",
+    "texture": "/NightmareMario/Stage/Texture/",
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 547773,
+     "file": 1296931
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "novastar-wii",
    "name": "NovaStar Wii",
    "author": "hitsu",
@@ -3984,6 +4536,98 @@
     "path": "icons/novastar-wii.png",
     "sha256": "5a3225325f80934f9b271237dd6d540c6883830bdb90e445ea78bda8f91a7b7b"
    }
+  },
+  {
+   "id": "nsmb-reimagined-on-wii-demo",
+   "name": "NSMB Reimagined on Wii (DEMO)",
+   "author": "Flaheo_60SC",
+   "description": "",
+   "version": "DEMO V0.1",
+   "revision": 1,
+   "date": "2026-11-14",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/740464"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1892062",
+    "size": 60755,
+    "sha256": null,
+    "md5": "93ee1e2dc39e645ab6bf621a6d2585c8",
+    "root": ""
+   },
+   "mod": {
+    "folder": "NSMB Reimagined DEMO V0.1/NSMBReimagined",
+    "xml": "NSMB Reimagined DEMO V0.1/riivolution/NSMB Reimagined.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/NSMBReimagined/Stage",
+    "texture": null,
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 740464,
+     "file": 1892062
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
+   "id": "nsmb-summer-sun-edition-demo",
+   "name": "NSMB Summer Sun Edition Demo",
+   "author": "Gumball Es Castigado GoAnimate",
+   "description": "Description",
+   "version": "",
+   "revision": 1,
+   "date": "2024-02-05",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/494072"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1133959",
+    "size": 572330022,
+    "sha256": null,
+    "md5": "e35f114ae2333a620ca3dedb2b3a8613",
+    "root": ""
+   },
+   "mod": {
+    "folder": "NewSMBW Summer Sun Edition DEMO/NMSSE",
+    "xml": "NewSMBW Summer Sun Edition DEMO/riivolution/NMSSE.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/NMSSE",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-1.30",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 494072,
+     "file": 1133959
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
   },
   {
    "id": "nsmb2-1-1-remade-in-nsmbw",
@@ -4210,6 +4854,52 @@
    ]
   },
   {
+   "id": "nsmbw-the-new-worlds",
+   "name": "NSMBW The New Worlds",
+   "author": "EliTeam",
+   "description": "",
+   "version": "0.01",
+   "revision": 1,
+   "date": "2024-08-07",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/533671"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1253082",
+    "size": 496257877,
+    "sha256": null,
+    "md5": "bc1edbf1782d5004e13d69826e28af58",
+    "root": ""
+   },
+   "mod": {
+    "folder": "NewerSMBW",
+    "xml": "riivolution/NewerSMBW.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/NewerSMBW",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-1.30",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 533671,
+     "file": 1253082
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "nsmbw-the-new-worlds-2-levels-only",
    "name": "NSMBW The New Worlds (2 Levels only)",
    "author": "",
@@ -4296,6 +4986,52 @@
     "path": "icons/nsmbw2-the-next-levels.png",
     "sha256": "251773c39bdb3ca9873f4aacb5e577fc9ce8a4679876b431f9224f44432e08fc"
    }
+  },
+  {
+   "id": "nsmbw-the-pipe-infection",
+   "name": "NSMBW: The Pipe infection",
+   "author": "Caleb23 (Robo23studios)",
+   "description": "My first ever mod",
+   "version": "1.0",
+   "revision": 1,
+   "date": "2025-11-08",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/631077"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1552960",
+    "size": 196479671,
+    "sha256": null,
+    "md5": "5046c9d539f5c4df3eadb660a9a5a8e1",
+    "root": ""
+   },
+   "mod": {
+    "folder": "NSMBW (The Pipe Infection) V1.0/nsmbw the pipe infection",
+    "xml": "NSMBW (The Pipe Infection) V1.0/riivolution/NSMBWpipes.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/nsmbw the pipe infection/Stage/",
+    "texture": "/nsmbw the pipe infection/Stage/Texture/",
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 631077,
+     "file": 1552960
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
   },
   {
    "id": "nsmbwer-plus",
@@ -4387,6 +5123,52 @@
     "path": "icons/ok-super-mario-bros-wii.png",
     "sha256": "dfc1c656d293cad576806630af863a791209a0333e98b81b5c23ac75e0ed6c4e"
    }
+  },
+  {
+   "id": "old-terrible-oiram-sistrs-u",
+   "name": "Old Terrible Oiram Sistrs. U",
+   "author": "Zapyrum",
+   "description": "NSMBWii, but everything is inverted",
+   "version": "1.0.1",
+   "revision": 1,
+   "date": "2026-11-29",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/740077"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1908395",
+    "size": 48717958,
+    "sha256": null,
+    "md5": "d5b4fcdf64502c5bf75fd3e4dd0852aa",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Old Terrible Oiram Sistrs. U/nsmb",
+    "xml": "Old Terrible Oiram Sistrs. U/riivolution/OTOSU.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/nsmb/Stage/",
+    "texture": "/nsmb/Stage/Texture/",
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 740077,
+     "file": 1908395
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
   },
   {
    "id": "oops-all-1-1",
@@ -4833,6 +5615,52 @@
    }
   },
   {
+   "id": "snowy-super-mario-bros-wii",
+   "name": "Snowy Super Mario Bros. Wii",
+   "author": "Dread Modders",
+   "description": "Adventures In a Snowy Land",
+   "version": "1",
+   "revision": 1,
+   "date": "2025-12-05",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/637694"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1574890",
+    "size": 185073126,
+    "sha256": null,
+    "md5": "7372462bd6a90da61e357d8f9d47b002",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Snowy/Snowy",
+    "xml": "Snowy/Riivolution/Snowy.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/Snowy",
+    "stage": "Stage",
+    "texture": "Stage/Texture",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 637694,
+     "file": 1574890
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "snowy-super-mario-bros-wii-updated",
    "name": "Snowy Super Mario Bros. Wii Updated",
    "author": "VioletNATP",
@@ -4926,6 +5754,52 @@
     "path": "icons/starlight-adventure.png",
     "sha256": "fdf84b5a473aab77f772a3af5e4ddea2dd0c3b862f02138d40bd0551dedab2bd"
    }
+  },
+  {
+   "id": "stretchy-mushies",
+   "name": "Stretchy Mushies",
+   "author": "HaloCraft",
+   "description": "A level for New Super Mario Bros. Wii",
+   "version": "",
+   "revision": 1,
+   "date": "2024-01-11",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/489589"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1120416",
+    "size": 7634586,
+    "sha256": null,
+    "md5": "ce17480c3f886d2ed053b5d0fc1d86b5",
+    "root": ""
+   },
+   "mod": {
+    "folder": "StretchyMushies/StretchyMushies/MarioBund",
+    "xml": "StretchyMushies/StretchyMushies/riivolution/MarioBund.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/MarioBund",
+    "stage": "Stage",
+    "texture": "Stage/Texture",
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 489589,
+     "file": 1120416
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
   },
   {
    "id": "stretchy-mushies-custom-level-v1",
@@ -5064,6 +5938,52 @@
    }
   },
   {
+   "id": "summer-sun-2-sunset-time-demo",
+   "name": "Summer Sun 2. Sunset Time - [DEMO]",
+   "author": "Senz_45",
+   "description": "",
+   "version": "1.0.1",
+   "revision": 1,
+   "date": "2025-03-07",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/579657"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1394820",
+    "size": 174196017,
+    "sha256": null,
+    "md5": "bf4c494b716ad25d92fe6d4fee071be4",
+    "root": ""
+   },
+   "mod": {
+    "folder": "SumSun2/NewerSMBW",
+    "xml": "SumSun2/riivolution/NewerSMBW.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/NewerSMBW",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 579657,
+     "file": 1394820
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "sunnysmbw",
    "name": "SunnySMBW",
    "author": "",
@@ -5154,6 +6074,52 @@
     "path": "icons/sunshine-super-mario-bros-paradise.png",
     "sha256": "32147c6a1f24fc2825a6696978399f6355a60bc65effc9bb454905052f3d87bd"
    }
+  },
+  {
+   "id": "super-luigi-and-the-golden-stars-demo",
+   "name": "Super Luigi And The Golden Stars (Demo)",
+   "author": "NeoFloyd64",
+   "description": "Description",
+   "version": "",
+   "revision": 1,
+   "date": "2026-07-04",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/691526"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1745401",
+    "size": 597036736,
+    "sha256": null,
+    "md5": "b3560589b3128b2f624a209b876ccd53",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Super Luigi And The Golden Stars (Demo)/SLATGSDemo",
+    "xml": "Super Luigi And The Golden Stars (Demo)/riivolution/SLATGSDemo.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/SLATGSDemo",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 691526,
+     "file": 1745401
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
   },
   {
    "id": "super-luigi-land-wii",
@@ -5536,6 +6502,52 @@
    }
   },
   {
+   "id": "super-mario-bros-sunset-demo",
+   "name": "Super Mario Bros. Sunset (Demo)",
+   "author": "NeoFloyd64",
+   "description": "Description",
+   "version": "",
+   "revision": 1,
+   "date": "2026-06-15",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/686315"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1729551",
+    "size": 512939820,
+    "sha256": null,
+    "md5": "1fffef3067db4cdfc3c015000515f1b6",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Super Mario Bros. Sunset (Demo)/SMBSunset",
+    "xml": "Super Mario Bros. Sunset (Demo)/riivolution/SMBSunset.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/SMBSunset",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 686315,
+     "file": 1729551
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "super-mario-codename-wonder",
    "name": "Super Mario Codename Wonder",
    "author": "",
@@ -5657,6 +6669,52 @@
     "path": "icons/super-mario-eternal-eclipse.png",
     "sha256": "ab2fbdf03748eec6aa9cfb89baa1fea2fc2d6b73f9374f15ae7e7b50d1605380"
    }
+  },
+  {
+   "id": "super-mario-frontiers-demo",
+   "name": "Super Mario Frontiers (Demo)",
+   "author": "Oddfox Team",
+   "description": "About of This Mod",
+   "version": "",
+   "revision": 1,
+   "date": "2026-06-05",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/683354"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1720527",
+    "size": 524877836,
+    "sha256": null,
+    "md5": "2a1c333602fb43881c71bf587628f7fa",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Super Mario Frontiers/NewerSMBW",
+    "xml": "Super Mario Frontiers/riivolution/NewerSMBW.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/NewerSMBW",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-1.30",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "gamebanana": {
+     "mod": 683354,
+     "file": 1720527
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
   },
   {
    "id": "super-mario-green-star-groove-demo-version-2",

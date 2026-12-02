@@ -1,0 +1,46 @@
+{
+ "id": "newer-binary-mario-demo",
+ "name": "Newer Binary Mario DEMO",
+ "author": "810beast",
+ "description": "A new adventure begins now",
+ "version": "",
+ "revision": 1,
+ "date": "2023-08-28",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/465362"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1046080",
+  "size": 574225804,
+  "sha256": null,
+  "md5": "138330d5b67c0594a7dd988a0306b871",
+  "root": ""
+ },
+ "mod": {
+  "folder": "NewerBinary",
+  "xml": "riivolution/NewerBinary.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/NewerBinary",
+  "stage": "Stages",
+  "texture": "Tilesets",
+  "code": "newer-custom",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 465362,
+   "file": 1046080
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

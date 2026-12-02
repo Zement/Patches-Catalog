@@ -1,0 +1,46 @@
+{
+ "id": "demo-super-mario-bros-wii-the-galaxy-travesy",
+ "name": "Demo Super Mario Bros Wii The Galaxy Travesy",
+ "author": "Fernis23227",
+ "description": "",
+ "version": "",
+ "revision": 1,
+ "date": "2026-08-05",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/700770"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1776701",
+  "size": 543614302,
+  "sha256": null,
+  "md5": "88d38842b7f0ab909ac70658728ff4f8",
+  "root": ""
+ },
+ "mod": {
+  "folder": "GalaxyTravesy (Demo)/GalaxyTravesy",
+  "xml": "GalaxyTravesy (Demo)/riivolution/GalaxyTravesy.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/GalaxyTravesy",
+  "stage": "Stages",
+  "texture": "Tilesets",
+  "code": "newer-1.30",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 700770,
+   "file": 1776701
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

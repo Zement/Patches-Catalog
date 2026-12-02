@@ -1,0 +1,46 @@
+{
+ "id": "nsmbw-the-pipe-infection",
+ "name": "NSMBW: The Pipe infection",
+ "author": "Caleb23 (Robo23studios)",
+ "description": "My first ever mod",
+ "version": "1.0",
+ "revision": 1,
+ "date": "2025-11-08",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/631077"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1552960",
+  "size": 196479671,
+  "sha256": null,
+  "md5": "5046c9d539f5c4df3eadb660a9a5a8e1",
+  "root": ""
+ },
+ "mod": {
+  "folder": "NSMBW (The Pipe Infection) V1.0/nsmbw the pipe infection",
+  "xml": "NSMBW (The Pipe Infection) V1.0/riivolution/NSMBWpipes.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/nsmbw the pipe infection/Stage/",
+  "texture": "/nsmbw the pipe infection/Stage/Texture/",
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 631077,
+   "file": 1552960
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "nsmb-reimagined-on-wii-demo",
+ "name": "NSMB Reimagined on Wii (DEMO)",
+ "author": "Flaheo_60SC",
+ "description": "",
+ "version": "DEMO V0.1",
+ "revision": 1,
+ "date": "2026-11-14",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/740464"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1892062",
+  "size": 60755,
+  "sha256": null,
+  "md5": "93ee1e2dc39e645ab6bf621a6d2585c8",
+  "root": ""
+ },
+ "mod": {
+  "folder": "NSMB Reimagined DEMO V0.1/NSMBReimagined",
+  "xml": "NSMB Reimagined DEMO V0.1/riivolution/NSMB Reimagined.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/NSMBReimagined/Stage",
+  "texture": null,
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 740464,
+   "file": 1892062
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

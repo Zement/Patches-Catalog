@@ -1,0 +1,46 @@
+{
+ "id": "autumn-super-mario-bros-wii",
+ "name": "Autumn Super Mario Bros. Wii",
+ "author": "Senz_45",
+ "description": "Autumnal Season",
+ "version": "1.0.1",
+ "revision": 1,
+ "date": "2026-03-08",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/656867"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1642863",
+  "size": 160607521,
+  "sha256": null,
+  "md5": "9197066eda0c39e778dbdcd83ddb722b",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Autumn SMBW - V1.0.1/AutumnSMBW",
+  "xml": "Autumn SMBW - V1.0.1/riivolution/AutumnSMBW.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/AutumnSMBW",
+  "stage": "Stages",
+  "texture": "Tilesets",
+  "code": "newer-1.30",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 656867,
+   "file": 1642863
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

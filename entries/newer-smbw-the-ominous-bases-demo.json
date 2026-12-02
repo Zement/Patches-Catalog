@@ -1,0 +1,46 @@
+{
+ "id": "newer-smbw-the-ominous-bases-demo",
+ "name": "Newer SMBW: The Ominous Bases (Demo)",
+ "author": "ArtDevice",
+ "description": "Is this the Base Mod? (Demo)",
+ "version": "0.1",
+ "revision": 1,
+ "date": "2025-03-25",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/583811"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1407482",
+  "size": 525617305,
+  "sha256": null,
+  "md5": "3feb9ea6480099bdeeca22597920a5f5",
+  "root": ""
+ },
+ "mod": {
+  "folder": "NewerSMBW",
+  "xml": "riivolution/NewerSMBW.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/NewerSMBW",
+  "stage": "Stages",
+  "texture": "Tilesets",
+  "code": "newer-custom",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 583811,
+   "file": 1407482
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

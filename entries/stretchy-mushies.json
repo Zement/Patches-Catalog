@@ -1,0 +1,46 @@
+{
+ "id": "stretchy-mushies",
+ "name": "Stretchy Mushies",
+ "author": "HaloCraft",
+ "description": "A level for New Super Mario Bros. Wii",
+ "version": "",
+ "revision": 1,
+ "date": "2024-01-11",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/489589"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1120416",
+  "size": 7634586,
+  "sha256": null,
+  "md5": "ce17480c3f886d2ed053b5d0fc1d86b5",
+  "root": ""
+ },
+ "mod": {
+  "folder": "StretchyMushies/StretchyMushies/MarioBund",
+  "xml": "StretchyMushies/StretchyMushies/riivolution/MarioBund.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/MarioBund",
+  "stage": "Stage",
+  "texture": "Stage/Texture",
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 489589,
+   "file": 1120416
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

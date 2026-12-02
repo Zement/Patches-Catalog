@@ -1,0 +1,46 @@
+{
+ "id": "super-luigi-and-the-golden-stars-demo",
+ "name": "Super Luigi And The Golden Stars (Demo)",
+ "author": "NeoFloyd64",
+ "description": "Description",
+ "version": "",
+ "revision": 1,
+ "date": "2026-07-04",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/691526"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1745401",
+  "size": 597036736,
+  "sha256": null,
+  "md5": "b3560589b3128b2f624a209b876ccd53",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Super Luigi And The Golden Stars (Demo)/SLATGSDemo",
+  "xml": "Super Luigi And The Golden Stars (Demo)/riivolution/SLATGSDemo.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/SLATGSDemo",
+  "stage": "Stages",
+  "texture": "Tilesets",
+  "code": "newer-custom",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 691526,
+   "file": 1745401
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

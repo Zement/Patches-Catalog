@@ -1,0 +1,46 @@
+{
+ "id": "old-terrible-oiram-sistrs-u",
+ "name": "Old Terrible Oiram Sistrs. U",
+ "author": "Zapyrum",
+ "description": "NSMBWii, but everything is inverted",
+ "version": "1.0.1",
+ "revision": 1,
+ "date": "2026-11-29",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/740077"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1908395",
+  "size": 48717958,
+  "sha256": null,
+  "md5": "d5b4fcdf64502c5bf75fd3e4dd0852aa",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Old Terrible Oiram Sistrs. U/nsmb",
+  "xml": "Old Terrible Oiram Sistrs. U/riivolution/OTOSU.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/nsmb/Stage/",
+  "texture": "/nsmb/Stage/Texture/",
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 740077,
+   "file": 1908395
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

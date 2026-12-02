@@ -1,0 +1,46 @@
+{
+ "id": "nightmare-mario-wii",
+ "name": "Nightmare Mario Wii",
+ "author": "Mayro",
+ "description": "Oh no.",
+ "version": "",
+ "revision": 1,
+ "date": "2024-10-11",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/547773"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1296931",
+  "size": 65929018,
+  "sha256": null,
+  "md5": "e0e3d891403e76faa1647035bbcd5bfb",
+  "root": ""
+ },
+ "mod": {
+  "folder": "NightmareMario",
+  "xml": "riivolution/NightmareMario.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/NightmareMario/Stage/",
+  "texture": "/NightmareMario/Stage/Texture/",
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 547773,
+   "file": 1296931
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

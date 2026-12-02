@@ -1,0 +1,46 @@
+{
+ "id": "super-mario-frontiers-demo",
+ "name": "Super Mario Frontiers (Demo)",
+ "author": "Oddfox Team",
+ "description": "About of This Mod",
+ "version": "",
+ "revision": 1,
+ "date": "2026-06-05",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/683354"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1720527",
+  "size": 524877836,
+  "sha256": null,
+  "md5": "2a1c333602fb43881c71bf587628f7fa",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Super Mario Frontiers/NewerSMBW",
+  "xml": "Super Mario Frontiers/riivolution/NewerSMBW.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/NewerSMBW",
+  "stage": "Stages",
+  "texture": "Tilesets",
+  "code": "newer-1.30",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 683354,
+   "file": 1720527
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

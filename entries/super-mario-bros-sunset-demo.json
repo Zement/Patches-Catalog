@@ -1,0 +1,46 @@
+{
+ "id": "super-mario-bros-sunset-demo",
+ "name": "Super Mario Bros. Sunset (Demo)",
+ "author": "NeoFloyd64",
+ "description": "Description",
+ "version": "",
+ "revision": 1,
+ "date": "2026-06-15",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/686315"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1729551",
+  "size": 512939820,
+  "sha256": null,
+  "md5": "1fffef3067db4cdfc3c015000515f1b6",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Super Mario Bros. Sunset (Demo)/SMBSunset",
+  "xml": "Super Mario Bros. Sunset (Demo)/riivolution/SMBSunset.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/SMBSunset",
+  "stage": "Stages",
+  "texture": "Tilesets",
+  "code": "newer-custom",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 686315,
+   "file": 1729551
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

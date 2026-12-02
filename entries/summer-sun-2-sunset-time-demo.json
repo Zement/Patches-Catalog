@@ -1,0 +1,46 @@
+{
+ "id": "summer-sun-2-sunset-time-demo",
+ "name": "Summer Sun 2. Sunset Time - [DEMO]",
+ "author": "Senz_45",
+ "description": "",
+ "version": "1.0.1",
+ "revision": 1,
+ "date": "2025-03-07",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/579657"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1394820",
+  "size": 174196017,
+  "sha256": null,
+  "md5": "bf4c494b716ad25d92fe6d4fee071be4",
+  "root": ""
+ },
+ "mod": {
+  "folder": "SumSun2/NewerSMBW",
+  "xml": "SumSun2/riivolution/NewerSMBW.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/NewerSMBW",
+  "stage": "Stages",
+  "texture": "Tilesets",
+  "code": "newer-custom",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 579657,
+   "file": 1394820
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

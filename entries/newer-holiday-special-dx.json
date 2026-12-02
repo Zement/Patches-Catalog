@@ -1,0 +1,46 @@
+{
+ "id": "newer-holiday-special-dx",
+ "name": "Newer Holiday Special DX",
+ "author": "Senz_45",
+ "description": "Merry Christmas",
+ "version": "1.0.1",
+ "revision": 1,
+ "date": "2024-12-16",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/562388"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1342579",
+  "size": 112461732,
+  "sha256": null,
+  "md5": "0f909e551342067cb62d4941bb32cdf5",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Newer Holiday Special DX/XmasNewer",
+  "xml": "Newer Holiday Special DX/riivolution/XmasNewer.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/XmasNewer",
+  "stage": "Stage",
+  "texture": "Stage/Texture",
+  "code": "loader",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "gamebanana": {
+   "mod": 562388,
+   "file": 1342579
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}
