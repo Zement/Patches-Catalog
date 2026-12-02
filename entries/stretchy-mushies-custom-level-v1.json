@@ -1,11 +1,11 @@
 {
  "id": "stretchy-mushies-custom-level-v1",
  "name": "Stretchy Mushies Custom Level v1",
- "author": "",
- "description": "",
+ "author": "HaloCraft",
+ "description": "A level for New Super Mario Bros. Wii",
  "version": "",
  "revision": 1,
- "date": "",
+ "date": "2024-01-11",
  "category": "mod",
  "length": null,
  "source": {
@@ -16,7 +16,8 @@
   "url": "https://archive.org/download/super-mario-wii-mods/Stretchy%20Mushies%20Custom%20Level%20v1.zip",
   "size": 7634586,
   "sha256": null,
-  "root": ""
+  "root": "",
+  "md5": "ce17480c3f886d2ed053b5d0fc1d86b5"
  },
  "mod": {
   "folder": "StretchyMushies/StretchyMushies/MarioBund",
@@ -34,9 +35,17 @@
   "code": null,
   "found_by": "G-c.7 discovery (archive.org mirror)",
   "archive_memory": 18,
-  "fixheaps_off": false
+  "fixheaps_off": false,
+  "gamebanana": {
+   "mod": 489589,
+   "file": 1120416
+  }
  },
  "listed": [
-  "archive"
- ]
+  "archive",
+  "gamebanana"
+ ],
+ "links": {
+  "gamebanana": "https://gamebanana.com/mods/489589"
+ }
 }

@@ -84,7 +84,9 @@ def main():
                 continue
             if change:
                 news.append((e, change))
-            continue
+            # An upstream elsewhere too (Snowy: its author's Drive folder): looked at by hand
+            if 'gamebanana.com' in str(src.get('upstream', 'gamebanana.com')):
+                continue
         if src.get('type') != 'hosted' or not src.get('upstream'):
             continue
         try:

@@ -368,52 +368,6 @@
    }
   },
   {
-   "id": "bupcraft-mod",
-   "name": "Bupcraft mod",
-   "author": "Bupcraft",
-   "description": "New Epic Super Ultimate 64 Minecrඞft.E",
-   "version": "1.5",
-   "revision": 1,
-   "date": "2024-07-26",
-   "category": "mod",
-   "length": null,
-   "source": {
-    "type": "hosted",
-    "host": "gamebanana",
-    "page": "https://gamebanana.com/mods/523548"
-   },
-   "download": {
-    "url": "https://gamebanana.com/dl/1266862",
-    "size": 271374697,
-    "sha256": null,
-    "md5": "b898d50b7189eb0145ba790be957c219",
-    "root": ""
-   },
-   "mod": {
-    "folder": "bupcraft",
-    "xml": "Riivolution/NSMBWer+.xml"
-   },
-   "definition": {
-    "type": "generated"
-   },
-   "base": "newer-smbw",
-   "requires": [],
-   "metadata": {
-    "xml_root": "/bupcraft",
-    "stage": "Stage",
-    "texture": "Stage/Texture",
-    "code": "newer-custom",
-    "found_by": "E-c2.0 GameBanana category 4392",
-    "gamebanana": {
-     "mod": 523548,
-     "file": 1266862
-    }
-   },
-   "listed": [
-    "gamebanana"
-   ]
-  },
-  {
    "id": "bupcraft-directors-cut",
    "name": "bupcraft: directors cut",
    "author": "BupCraft",
@@ -2459,11 +2413,11 @@
   {
    "id": "new-epic-super-ultimate-64-minecraft",
    "name": "New Epic Super Ultimate 64 Minecraft",
-   "author": "",
-   "description": "",
-   "version": "",
+   "author": "Bupcraft",
+   "description": "New Epic Super Ultimate 64 Minecrඞft.E",
+   "version": "1.5",
    "revision": 1,
-   "date": "",
+   "date": "2024-07-26",
    "category": "mod",
    "length": null,
    "source": {
@@ -2474,7 +2428,8 @@
     "url": "https://archive.org/download/super-mario-wii-mods/New%20Epic%20Super%20Ultimate%2064%20Minecraft.zip",
     "size": 271374697,
     "sha256": null,
-    "root": ""
+    "root": "",
+    "md5": "b898d50b7189eb0145ba790be957c219"
    },
    "mod": {
     "folder": "bupcraft",
@@ -2492,11 +2447,19 @@
     "code": "newer-custom",
     "found_by": "G-c.7 discovery (archive.org mirror)",
     "archive_memory": 20,
-    "fixheaps_off": true
+    "fixheaps_off": true,
+    "gamebanana": {
+     "mod": 523548,
+     "file": 1266862
+    }
    },
    "listed": [
-    "archive"
+    "archive",
+    "gamebanana"
    ],
+   "links": {
+    "gamebanana": "https://gamebanana.com/mods/523548"
+   },
    "icon": {
     "path": "icons/new-epic-super-ultimate-64-minecraft.png",
     "sha256": "010f27f35b42fa269b85c40442b331e3574317b4fb68c862ad4585f9e4ec5617"
@@ -4854,59 +4817,13 @@
    ]
   },
   {
-   "id": "nsmbw-the-new-worlds",
-   "name": "NSMBW The New Worlds",
+   "id": "nsmbw-the-new-worlds-2-levels-only",
+   "name": "NSMBW The New Worlds (2 Levels only)",
    "author": "EliTeam",
    "description": "",
    "version": "0.01",
    "revision": 1,
    "date": "2024-08-07",
-   "category": "mod",
-   "length": null,
-   "source": {
-    "type": "hosted",
-    "host": "gamebanana",
-    "page": "https://gamebanana.com/mods/533671"
-   },
-   "download": {
-    "url": "https://gamebanana.com/dl/1253082",
-    "size": 496257877,
-    "sha256": null,
-    "md5": "bc1edbf1782d5004e13d69826e28af58",
-    "root": ""
-   },
-   "mod": {
-    "folder": "NewerSMBW",
-    "xml": "riivolution/NewerSMBW.xml"
-   },
-   "definition": {
-    "type": "generated"
-   },
-   "base": "newer-smbw",
-   "requires": [],
-   "metadata": {
-    "xml_root": "/NewerSMBW",
-    "stage": "Stages",
-    "texture": "Tilesets",
-    "code": "newer-1.30",
-    "found_by": "E-c2.0 GameBanana category 4392",
-    "gamebanana": {
-     "mod": 533671,
-     "file": 1253082
-    }
-   },
-   "listed": [
-    "gamebanana"
-   ]
-  },
-  {
-   "id": "nsmbw-the-new-worlds-2-levels-only",
-   "name": "NSMBW The New Worlds (2 Levels only)",
-   "author": "",
-   "description": "",
-   "version": "",
-   "revision": 1,
-   "date": "",
    "category": "mod",
    "length": null,
    "source": {
@@ -4917,7 +4834,8 @@
     "url": "https://archive.org/download/super-mario-wii-mods/NSMBW%20The%20New%20Worlds%20%282%20Levels%20only%29.zip",
     "size": 496257877,
     "sha256": null,
-    "root": ""
+    "root": "",
+    "md5": "bc1edbf1782d5004e13d69826e28af58"
    },
    "mod": {
     "folder": "NewerSMBW",
@@ -4935,11 +4853,19 @@
     "code": "newer-1.30",
     "found_by": "G-c.7 discovery (archive.org mirror)",
     "archive_memory": 20,
-    "fixheaps_off": true
+    "fixheaps_off": true,
+    "gamebanana": {
+     "mod": 533671,
+     "file": 1253082
+    }
    },
    "listed": [
-    "archive"
-   ]
+    "archive",
+    "gamebanana"
+   ],
+   "links": {
+    "gamebanana": "https://gamebanana.com/mods/533671"
+   }
   },
   {
    "id": "nsmbw2-the-next-levels",
@@ -5615,52 +5541,6 @@
    }
   },
   {
-   "id": "snowy-super-mario-bros-wii",
-   "name": "Snowy Super Mario Bros. Wii",
-   "author": "Dread Modders",
-   "description": "Adventures In a Snowy Land",
-   "version": "1",
-   "revision": 1,
-   "date": "2025-12-05",
-   "category": "mod",
-   "length": null,
-   "source": {
-    "type": "hosted",
-    "host": "gamebanana",
-    "page": "https://gamebanana.com/mods/637694"
-   },
-   "download": {
-    "url": "https://gamebanana.com/dl/1574890",
-    "size": 185073126,
-    "sha256": null,
-    "md5": "7372462bd6a90da61e357d8f9d47b002",
-    "root": ""
-   },
-   "mod": {
-    "folder": "Snowy/Snowy",
-    "xml": "Snowy/Riivolution/Snowy.xml"
-   },
-   "definition": {
-    "type": "generated"
-   },
-   "base": "newer-smbw",
-   "requires": [],
-   "metadata": {
-    "xml_root": "/Snowy",
-    "stage": "Stage",
-    "texture": "Stage/Texture",
-    "code": "newer-custom",
-    "found_by": "E-c2.0 GameBanana category 4392",
-    "gamebanana": {
-     "mod": 637694,
-     "file": 1574890
-    }
-   },
-   "listed": [
-    "gamebanana"
-   ]
-  },
-  {
    "id": "snowy-super-mario-bros-wii-updated",
    "name": "Snowy Super Mario Bros. Wii Updated",
    "author": "VioletNATP",
@@ -5698,11 +5578,19 @@
     "code": "newer-custom",
     "found_by": "G-c.8c discovery; Drive folder downloaded 2026-11-09 (D-o.5 Reply 42)",
     "archive_memory": 20,
-    "fixheaps_off": true
+    "fixheaps_off": true,
+    "gamebanana": {
+     "mod": 637694,
+     "file": 1574890
+    }
    },
    "listed": [
-    "discord"
+    "discord",
+    "gamebanana"
    ],
+   "links": {
+    "gamebanana": "https://gamebanana.com/mods/637694"
+   },
    "icon": {
     "path": "icons/snowy-super-mario-bros-wii-updated.png",
     "sha256": "eec5544cb7acad4f1bc75edd18db4aee4d7fb908e8341d0816d609d269db1ebc"
@@ -5756,59 +5644,13 @@
    }
   },
   {
-   "id": "stretchy-mushies",
-   "name": "Stretchy Mushies",
+   "id": "stretchy-mushies-custom-level-v1",
+   "name": "Stretchy Mushies Custom Level v1",
    "author": "HaloCraft",
    "description": "A level for New Super Mario Bros. Wii",
    "version": "",
    "revision": 1,
    "date": "2024-01-11",
-   "category": "mod",
-   "length": null,
-   "source": {
-    "type": "hosted",
-    "host": "gamebanana",
-    "page": "https://gamebanana.com/mods/489589"
-   },
-   "download": {
-    "url": "https://gamebanana.com/dl/1120416",
-    "size": 7634586,
-    "sha256": null,
-    "md5": "ce17480c3f886d2ed053b5d0fc1d86b5",
-    "root": ""
-   },
-   "mod": {
-    "folder": "StretchyMushies/StretchyMushies/MarioBund",
-    "xml": "StretchyMushies/StretchyMushies/riivolution/MarioBund.xml"
-   },
-   "definition": {
-    "type": "generated"
-   },
-   "base": "retail",
-   "requires": [],
-   "metadata": {
-    "xml_root": "/MarioBund",
-    "stage": "Stage",
-    "texture": "Stage/Texture",
-    "code": null,
-    "found_by": "E-c2.0 GameBanana category 4392",
-    "gamebanana": {
-     "mod": 489589,
-     "file": 1120416
-    }
-   },
-   "listed": [
-    "gamebanana"
-   ]
-  },
-  {
-   "id": "stretchy-mushies-custom-level-v1",
-   "name": "Stretchy Mushies Custom Level v1",
-   "author": "",
-   "description": "",
-   "version": "",
-   "revision": 1,
-   "date": "",
    "category": "mod",
    "length": null,
    "source": {
@@ -5819,7 +5661,8 @@
     "url": "https://archive.org/download/super-mario-wii-mods/Stretchy%20Mushies%20Custom%20Level%20v1.zip",
     "size": 7634586,
     "sha256": null,
-    "root": ""
+    "root": "",
+    "md5": "ce17480c3f886d2ed053b5d0fc1d86b5"
    },
    "mod": {
     "folder": "StretchyMushies/StretchyMushies/MarioBund",
@@ -5837,11 +5680,19 @@
     "code": null,
     "found_by": "G-c.7 discovery (archive.org mirror)",
     "archive_memory": 18,
-    "fixheaps_off": false
+    "fixheaps_off": false,
+    "gamebanana": {
+     "mod": 489589,
+     "file": 1120416
+    }
    },
    "listed": [
-    "archive"
-   ]
+    "archive",
+    "gamebanana"
+   ],
+   "links": {
+    "gamebanana": "https://gamebanana.com/mods/489589"
+   }
   },
   {
    "id": "stupid-super-mario-bros-wii-beta",

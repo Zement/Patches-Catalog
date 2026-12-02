@@ -1,11 +1,11 @@
 {
  "id": "new-epic-super-ultimate-64-minecraft",
  "name": "New Epic Super Ultimate 64 Minecraft",
- "author": "",
- "description": "",
- "version": "",
+ "author": "Bupcraft",
+ "description": "New Epic Super Ultimate 64 Minecrඞft.E",
+ "version": "1.5",
  "revision": 1,
- "date": "",
+ "date": "2024-07-26",
  "category": "mod",
  "length": null,
  "source": {
@@ -16,7 +16,8 @@
   "url": "https://archive.org/download/super-mario-wii-mods/New%20Epic%20Super%20Ultimate%2064%20Minecraft.zip",
   "size": 271374697,
   "sha256": null,
-  "root": ""
+  "root": "",
+  "md5": "b898d50b7189eb0145ba790be957c219"
  },
  "mod": {
   "folder": "bupcraft",
@@ -34,9 +35,17 @@
   "code": "newer-custom",
   "found_by": "G-c.7 discovery (archive.org mirror)",
   "archive_memory": 20,
-  "fixheaps_off": true
+  "fixheaps_off": true,
+  "gamebanana": {
+   "mod": 523548,
+   "file": 1266862
+  }
  },
  "listed": [
-  "archive"
- ]
+  "archive",
+  "gamebanana"
+ ],
+ "links": {
+  "gamebanana": "https://gamebanana.com/mods/523548"
+ }
 }

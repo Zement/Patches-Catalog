@@ -36,9 +36,17 @@
   "code": "newer-custom",
   "found_by": "G-c.8c discovery; Drive folder downloaded 2026-11-09 (D-o.5 Reply 42)",
   "archive_memory": 20,
-  "fixheaps_off": true
+  "fixheaps_off": true,
+  "gamebanana": {
+   "mod": 637694,
+   "file": 1574890
+  }
  },
  "listed": [
-  "discord"
- ]
+  "discord",
+  "gamebanana"
+ ],
+ "links": {
+  "gamebanana": "https://gamebanana.com/mods/637694"
+ }
 }

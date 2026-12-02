@@ -1,11 +1,11 @@
 {
  "id": "nsmbw-the-new-worlds-2-levels-only",
  "name": "NSMBW The New Worlds (2 Levels only)",
- "author": "",
+ "author": "EliTeam",
  "description": "",
- "version": "",
+ "version": "0.01",
  "revision": 1,
- "date": "",
+ "date": "2024-08-07",
  "category": "mod",
  "length": null,
  "source": {
@@ -16,7 +16,8 @@
   "url": "https://archive.org/download/super-mario-wii-mods/NSMBW%20The%20New%20Worlds%20%282%20Levels%20only%29.zip",
   "size": 496257877,
   "sha256": null,
-  "root": ""
+  "root": "",
+  "md5": "bc1edbf1782d5004e13d69826e28af58"
  },
  "mod": {
   "folder": "NewerSMBW",
@@ -34,9 +35,17 @@
   "code": "newer-1.30",
   "found_by": "G-c.7 discovery (archive.org mirror)",
   "archive_memory": 20,
-  "fixheaps_off": true
+  "fixheaps_off": true,
+  "gamebanana": {
+   "mod": 533671,
+   "file": 1253082
+  }
  },
  "listed": [
-  "archive"
- ]
+  "archive",
+  "gamebanana"
+ ],
+ "links": {
+  "gamebanana": "https://gamebanana.com/mods/533671"
+ }
 }
