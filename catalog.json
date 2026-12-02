@@ -1120,6 +1120,54 @@
    }
   },
   {
+   "id": "deximal-super-mario-bros-wii",
+   "name": "Deximal Super Mario Bros Wii",
+   "author": "NikoKarumi",
+   "description": "Deximal Mario Bros Wii",
+   "version": "DEMO",
+   "revision": 1,
+   "date": "2026-12-02",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/722508",
+    "upstream": "https://gamebanana.com/mods/722508",
+    "checked": "2026-12-02",
+    "tag": "deximal-super-mario-bros-wii/DEMO-1"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases/download/deximal-super-mario-bros-wii/DEMO-1/deximal-super-mario-bros-wii-DEMO-1.zip",
+    "size": 94150228,
+    "sha256": "773cd72a7de4cc139a0d5e74e8b5fc1f3d3d5b9835ff881eb9c845e6f475afb8",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Dexmial Mario bros Wii DEMO/deximalmbw",
+    "xml": "Dexmial Mario bros Wii DEMO/riivolution/deximalmbw.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/deximalmbw/Stage",
+    "texture": "/deximalmbw/Stage/Texture",
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "repacked_from": "dexmial_mario_bros_wii_demo.rar",
+    "gamebanana": {
+     "mod": 722508,
+     "file": 1832029
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "epic-super-bowser-world",
    "name": "Epic Super Bowser World",
    "author": "Leplap, Weland",
@@ -1529,6 +1577,54 @@
    ]
   },
   {
+   "id": "impossible-pit-jump",
+   "name": "Impossible Pit Jump",
+   "author": "maxblue",
+   "description": "makes a jump in 6-4 harder",
+   "version": "1.0",
+   "revision": 1,
+   "date": "2026-12-02",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/677719",
+    "upstream": "https://gamebanana.com/mods/677719",
+    "checked": "2026-12-02",
+    "tag": "impossible-pit-jump/1.0-1"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases/download/impossible-pit-jump/1.0-1/impossible-pit-jump-1.0-1.zip",
+    "size": 6544200,
+    "sha256": "9a15b165928012a9a5031d8f37cba6e34feea9c3cc63d9731d2c79464b4988c3",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Impossible Jump",
+    "xml": "riivolution/Impossible Jump.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/Impossible Jump/Stage",
+    "texture": "/Impossible Jump/Stage/Texture",
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "repacked_from": "impossible_jump_mod.rar",
+    "gamebanana": {
+     "mod": 677719,
+     "file": 1703306
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "impostor",
    "name": "Impostor",
    "author": "laupok",
@@ -1713,6 +1809,54 @@
     "path": "icons/lava-smbw-apocalypse.png",
     "sha256": "6ca06eca65ed6ac4929915a72eaa5786af78e6e89e3e0677ceea7bf85540ed39"
    }
+  },
+  {
+   "id": "lucid-dream-mario-wii-escape-2-africa",
+   "name": "Lucid Dream Mario Wii: Escape 2 Africa",
+   "author": "SmeckoGeck46",
+   "description": "This is your dream. Do what you want.",
+   "version": "3.1.6",
+   "revision": 1,
+   "date": "2026-12-02",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/615184",
+    "upstream": "https://gamebanana.com/mods/615184",
+    "checked": "2026-12-02",
+    "tag": "lucid-dream-mario-wii-escape-2-africa/3.1.6-1"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases/download/lucid-dream-mario-wii-escape-2-africa/3.1.6-1/lucid-dream-mario-wii-escape-2-africa-3.1.6-1.zip",
+    "size": 778642861,
+    "sha256": "9f43665086fd29de11b740a79189e192fc970a3ef8e424270bdf3d90e8ed7abd",
+    "root": ""
+   },
+   "mod": {
+    "folder": "escape2africa_NSMBWer+",
+    "xml": "riivolution/NSMBWer+.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "nsmbwer-plus",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/escape2africa_NSMBWer+",
+    "stage": "Stage",
+    "texture": "Stage/Texture",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "repacked_from": "ldmw_escape2africa_release_v3-1-6.7z",
+    "gamebanana": {
+     "mod": 615184,
+     "file": 1792711
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
   },
   {
    "id": "luigi-s-quest",
@@ -2411,6 +2555,54 @@
    }
   },
   {
+   "id": "mrdshoawgtimtbp",
+   "name": "MRDSHOAWGTIMTBP",
+   "author": "MirrorRainbowDash",
+   "description": "the stupidest hack ever created",
+   "version": "1.0",
+   "revision": 1,
+   "date": "2026-12-02",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/667656",
+    "upstream": "https://gamebanana.com/mods/667656",
+    "checked": "2026-12-02",
+    "tag": "mrdshoawgtimtbp/1.0-1"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases/download/mrdshoawgtimtbp/1.0-1/mrdshoawgtimtbp-1.0-1.zip",
+    "size": 190789622,
+    "sha256": "4f8dbe0801ca6d8c6cb20f6f0f4c9bf555c3d2e031975446d694585790549636",
+    "root": ""
+   },
+   "mod": {
+    "folder": "MirrorRainbowDash's Stupid Hack Of A Wii Game That Is Meant To Be Painful/MRDSHOAWGTIMTBP",
+    "xml": "MirrorRainbowDash's Stupid Hack Of A Wii Game That Is Meant To Be Painful/riivolution/PainWii.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/MRDSHOAWGTIMTBP/Stage/",
+    "texture": "/MRDSHOAWGTIMTBP/Stage/Texture/",
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "repacked_from": "mirrorrainbowdash_s_stupid_hack_of_a_wii_game_that_is_meant_to_be_painful.7z",
+    "gamebanana": {
+     "mod": 667656,
+     "file": 1670903
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "new-epic-super-ultimate-64-minecraft",
    "name": "New Epic Super Ultimate 64 Minecraft",
    "author": "Bupcraft",
@@ -2593,6 +2785,54 @@
    "links": {},
    "listed": [
     "discord"
+   ]
+  },
+  {
+   "id": "new-super-mario-alejogamer-extrem",
+   "name": "new super mario alejogamer extrem",
+   "author": "Alejogamer100",
+   "description": "Alejogamer super mario extrem edition",
+   "version": "1",
+   "revision": 1,
+   "date": "2026-12-02",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/745384",
+    "upstream": "https://gamebanana.com/mods/745384",
+    "checked": "2026-12-02",
+    "tag": "new-super-mario-alejogamer-extrem/1-1"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases/download/new-super-mario-alejogamer-extrem/1-1/new-super-mario-alejogamer-extrem-1-1.zip",
+    "size": 380681341,
+    "sha256": "d3099b07c0542db31c1becec26d8329eb2c92017008e678c7124342ca43bf53b",
+    "root": ""
+   },
+   "mod": {
+    "folder": "CONVERSION DEMO/W91/deluxe",
+    "xml": "CONVERSION DEMO/W91/riivolution/Deluxe.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/deluxe/Stage",
+    "texture": "/deluxe/Stage/Texture",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "repacked_from": "conversion_demo_4b316.rar",
+    "gamebanana": {
+     "mod": 745384,
+     "file": 1903510
+    }
+   },
+   "listed": [
+    "gamebanana"
    ]
   },
   {
@@ -3102,6 +3342,54 @@
    },
    "listed": [
     "archive"
+   ]
+  },
+  {
+   "id": "new-super-mario-bros-wii-relocated",
+   "name": "New Super Mario Bros. Wii RELOCATED",
+   "author": "CheeseTM",
+   "description": "Hi ;)",
+   "version": "3.2",
+   "revision": 1,
+   "date": "2026-12-02",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/729419",
+    "upstream": "https://gamebanana.com/mods/729419",
+    "checked": "2026-12-02",
+    "tag": "new-super-mario-bros-wii-relocated/3.2-1"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases/download/new-super-mario-bros-wii-relocated/3.2-1/new-super-mario-bros-wii-relocated-3.2-1.zip",
+    "size": 125923932,
+    "sha256": "a8f88d2d939755ffcf94302f37f6c958eef8234c82896e2c359088d0224ce81d",
+    "root": ""
+   },
+   "mod": {
+    "folder": "NSMBWiiRelocated",
+    "xml": "riivolution/New_Super_Mario_Bros_Wii_Relocated.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/NSMBWiiRelocated/Stage",
+    "texture": "/NSMBWiiRelocated/Stage/Texture",
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "repacked_from": "nsmbwiirelocated_v32.rar",
+    "gamebanana": {
+     "mod": 729419,
+     "file": 1857094
+    }
+   },
+   "listed": [
+    "gamebanana"
    ]
   },
   {
@@ -4082,6 +4370,54 @@
    }
   },
   {
+   "id": "newer-super-mario-crash-of-the-plane",
+   "name": "Newer Super Mario Crash Of The Plane",
+   "author": "Leo_Trebouta",
+   "description": "NewerCOTP",
+   "version": "1.0",
+   "revision": 1,
+   "date": "2026-12-02",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/665223",
+    "upstream": "https://gamebanana.com/mods/665223",
+    "checked": "2026-12-02",
+    "tag": "newer-super-mario-crash-of-the-plane/1.0-1"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases/download/newer-super-mario-crash-of-the-plane/1.0-1/newer-super-mario-crash-of-the-plane-1.0-1.zip",
+    "size": 381472132,
+    "sha256": "3da55c40acd302002e5569f10b1a41ea880ff028ae16de287e729083482f027f",
+    "root": ""
+   },
+   "mod": {
+    "folder": "NewerCOTP_EN/NewerSMBCrashOfThePlane",
+    "xml": "NewerCOTP_EN/riivolution/NewerSMBCrashOfThePlane.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/NewerSMBCrashOfThePlane",
+    "stage": "Stages",
+    "texture": "Tilesets",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "repacked_from": "newercotp_en.rar",
+    "gamebanana": {
+     "mod": 665223,
+     "file": 1835732
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "newer-super-mario-tourism-in-shimane",
    "name": "Newer Super Mario Tourism in Shimane",
    "author": "wakanameko",
@@ -4723,6 +5059,54 @@
    }
   },
   {
+   "id": "nsmbw-chaos-edition",
+   "name": "NSMBW Chaos Edition",
+   "author": "Dread Modders",
+   "description": "True Chaos Is Here...",
+   "version": "3",
+   "revision": 1,
+   "date": "2026-12-02",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/581978",
+    "upstream": "https://gamebanana.com/mods/581978",
+    "checked": "2026-12-02",
+    "tag": "nsmbw-chaos-edition/3-1"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases/download/nsmbw-chaos-edition/3-1/nsmbw-chaos-edition-3-1.zip",
+    "size": 249797388,
+    "sha256": "2f26bde99f89aba099b1c69f023a60e5e2377b2fa623d06e7b76eaa5c8d60f93",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Chaos2024v3Multiplayer/Chaos",
+    "xml": "Chaos2024v3Multiplayer/riivolution/Chaos.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/Chaos/Stage",
+    "texture": "/Chaos/Stage/Texture",
+    "code": "loader",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "repacked_from": "chaos2024download.rar",
+    "gamebanana": {
+     "mod": 581978,
+     "file": 1401914
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
    "id": "nsmbw-grand-star-mode",
    "name": "NSMBW Grand Star Mode",
    "author": "StarTech Entertainment",
@@ -4767,6 +5151,54 @@
     "path": "icons/nsmbw-grand-star-mode.png",
     "sha256": "153ed93798a4909ccb19a39be96106ec21139ad9ced71ce1570dc5b5e16ca4f7"
    }
+  },
+  {
+   "id": "nsmbw-superstar-mode",
+   "name": "NSMBW Superstar Mode",
+   "author": "Dread Modders",
+   "description": "A New Challenge Arises",
+   "version": "V2.1",
+   "revision": 1,
+   "date": "2026-12-02",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/560625",
+    "upstream": "https://gamebanana.com/mods/560625",
+    "checked": "2026-12-02",
+    "tag": "nsmbw-superstar-mode/V2.1-1"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases/download/nsmbw-superstar-mode/V2.1-1/nsmbw-superstar-mode-V2.1-1.zip",
+    "size": 491154382,
+    "sha256": "a7d29052e5aa27c38fa5112d0466862b73d49efa964447b5e443bdb0a969a259",
+    "root": ""
+   },
+   "mod": {
+    "folder": "SSMode Demo v2.1/SM Demo v2 Release/Mod/Superstar (Console)/Superstar",
+    "xml": "SSMode Demo v2.1/SM Demo v2 Release/Mod/Superstar (Console)/Riivolution/Superstar.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "newer-smbw",
+   "requires": [],
+   "metadata": {
+    "xml_root": "/Superstar",
+    "stage": "./Stage",
+    "texture": "./Stage/Texture",
+    "code": "newer-custom",
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "repacked_from": "ssmode_demo_v21.rar",
+    "gamebanana": {
+     "mod": 560625,
+     "file": 1478817
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
   },
   {
    "id": "nsmbw-the-green-stars",
@@ -4953,6 +5385,102 @@
     "gamebanana": {
      "mod": 631077,
      "file": 1552960
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
+   "id": "nsmbw-yoshi-tax-frauds-beta",
+   "name": "NSMBW: Yoshi Tax Frauds [BETA]",
+   "author": "Nezu_1",
+   "description": "A brand new Rom Hack in development.",
+   "version": "0.1.2.1",
+   "revision": 1,
+   "date": "2026-12-02",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/531778",
+    "upstream": "https://gamebanana.com/mods/531778",
+    "checked": "2026-12-02",
+    "tag": "nsmbw-yoshi-tax-frauds-beta/0.1.2.1-1"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases/download/nsmbw-yoshi-tax-frauds-beta/0.1.2.1-1/nsmbw-yoshi-tax-frauds-beta-0.1.2.1-1.zip",
+    "size": 8219639,
+    "sha256": "ec9da69126fdd188b0c6fbf0422b368cfbdc035278b04ab876d08da5f5eb40dd",
+    "root": ""
+   },
+   "mod": {
+    "folder": "NSMBW YTF",
+    "xml": "riivolution/NSMBW Yoshi tax Frauds.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/NSMBW YTF/Stage/",
+    "texture": "/NSMBW YTF/Stage/Texture",
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "repacked_from": "nsmbw_ytf_0121.rar",
+    "gamebanana": {
+     "mod": 531778,
+     "file": 1258964
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ]
+  },
+  {
+   "id": "nsmbwcm",
+   "name": "NSMBWCM",
+   "author": "Capers Team",
+   "description": "",
+   "version": "1.0",
+   "revision": 1,
+   "date": "2026-12-02",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/589369",
+    "upstream": "https://gamebanana.com/mods/589369",
+    "checked": "2026-12-02",
+    "tag": "nsmbwcm/1.0-1"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases/download/nsmbwcm/1.0-1/nsmbwcm-1.0-1.zip",
+    "size": 202642999,
+    "sha256": "5dcfc8abb87b77007bd72902859a6faaf3aaa385bf834740954ae409effcb222",
+    "root": ""
+   },
+   "mod": {
+    "folder": "Custom Music/NSMBWCM",
+    "xml": "Custom Music/riivolution/NSMBCM.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/NSMBWCM/Stage",
+    "texture": "/NSMBWCM/Stage/Texture",
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "repacked_from": "nsmbw_custom_music_94846.rar",
+    "gamebanana": {
+     "mod": 589369,
+     "file": 1428438
     }
    },
    "listed": [
@@ -5238,6 +5766,54 @@
    },
    "listed": [
     "github"
+   ]
+  },
+  {
+   "id": "pseudo-super-mario-bros-wii-demo",
+   "name": "pseudo super mario bros wii (demo)",
+   "author": "fireball64",
+   "description": "new super mario bros wii but twisted",
+   "version": "1.0",
+   "revision": 1,
+   "date": "2026-12-02",
+   "category": "demo",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/734115",
+    "upstream": "https://gamebanana.com/mods/734115",
+    "checked": "2026-12-02",
+    "tag": "pseudo-super-mario-bros-wii-demo/1.0-1"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases/download/pseudo-super-mario-bros-wii-demo/1.0-1/pseudo-super-mario-bros-wii-demo-1.0-1.zip",
+    "size": 233524,
+    "sha256": "9f4eb833a5d5cfdee24279bba411a2e3f7ef513378482276d41d4b50275a73cb",
+    "root": ""
+   },
+   "mod": {
+    "folder": "psmb demo/nsmb-p",
+    "xml": "psmb demo/riivolution/pseudo smbwii.xml"
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "xml_root": null,
+    "stage": "/nsmb-p/Stage/",
+    "texture": "/nsmb-p/Stage/Texture/",
+    "code": null,
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "repacked_from": "psmb.7z",
+    "gamebanana": {
+     "mod": 734115,
+     "file": 1869823
+    }
+   },
+   "listed": [
+    "gamebanana"
    ]
   },
   {

@@ -1,0 +1,48 @@
+{
+ "id": "new-super-mario-alejogamer-extrem",
+ "name": "new super mario alejogamer extrem",
+ "author": "Alejogamer100",
+ "description": "Alejogamer super mario extrem edition",
+ "version": "1",
+ "revision": 1,
+ "date": "2026-12-02",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/745384",
+  "upstream": "https://gamebanana.com/mods/745384",
+  "checked": "2026-12-02",
+  "tag": "new-super-mario-alejogamer-extrem/1-1"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/new-super-mario-alejogamer-extrem/1-1/new-super-mario-alejogamer-extrem-1-1.zip",
+  "size": 380681341,
+  "sha256": "d3099b07c0542db31c1becec26d8329eb2c92017008e678c7124342ca43bf53b",
+  "root": ""
+ },
+ "mod": {
+  "folder": "CONVERSION DEMO/W91/deluxe",
+  "xml": "CONVERSION DEMO/W91/riivolution/Deluxe.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/deluxe/Stage",
+  "texture": "/deluxe/Stage/Texture",
+  "code": "newer-custom",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "repacked_from": "conversion_demo_4b316.rar",
+  "gamebanana": {
+   "mod": 745384,
+   "file": 1903510
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

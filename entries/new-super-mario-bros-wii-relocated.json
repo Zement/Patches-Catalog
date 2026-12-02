@@ -1,0 +1,48 @@
+{
+ "id": "new-super-mario-bros-wii-relocated",
+ "name": "New Super Mario Bros. Wii RELOCATED",
+ "author": "CheeseTM",
+ "description": "Hi ;)",
+ "version": "3.2",
+ "revision": 1,
+ "date": "2026-12-02",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/729419",
+  "upstream": "https://gamebanana.com/mods/729419",
+  "checked": "2026-12-02",
+  "tag": "new-super-mario-bros-wii-relocated/3.2-1"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/new-super-mario-bros-wii-relocated/3.2-1/new-super-mario-bros-wii-relocated-3.2-1.zip",
+  "size": 125923932,
+  "sha256": "a8f88d2d939755ffcf94302f37f6c958eef8234c82896e2c359088d0224ce81d",
+  "root": ""
+ },
+ "mod": {
+  "folder": "NSMBWiiRelocated",
+  "xml": "riivolution/New_Super_Mario_Bros_Wii_Relocated.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/NSMBWiiRelocated/Stage",
+  "texture": "/NSMBWiiRelocated/Stage/Texture",
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "repacked_from": "nsmbwiirelocated_v32.rar",
+  "gamebanana": {
+   "mod": 729419,
+   "file": 1857094
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

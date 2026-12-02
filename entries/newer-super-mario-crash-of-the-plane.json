@@ -1,0 +1,48 @@
+{
+ "id": "newer-super-mario-crash-of-the-plane",
+ "name": "Newer Super Mario Crash Of The Plane",
+ "author": "Leo_Trebouta",
+ "description": "NewerCOTP",
+ "version": "1.0",
+ "revision": 1,
+ "date": "2026-12-02",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/665223",
+  "upstream": "https://gamebanana.com/mods/665223",
+  "checked": "2026-12-02",
+  "tag": "newer-super-mario-crash-of-the-plane/1.0-1"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/newer-super-mario-crash-of-the-plane/1.0-1/newer-super-mario-crash-of-the-plane-1.0-1.zip",
+  "size": 381472132,
+  "sha256": "3da55c40acd302002e5569f10b1a41ea880ff028ae16de287e729083482f027f",
+  "root": ""
+ },
+ "mod": {
+  "folder": "NewerCOTP_EN/NewerSMBCrashOfThePlane",
+  "xml": "NewerCOTP_EN/riivolution/NewerSMBCrashOfThePlane.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/NewerSMBCrashOfThePlane",
+  "stage": "Stages",
+  "texture": "Tilesets",
+  "code": "newer-custom",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "repacked_from": "newercotp_en.rar",
+  "gamebanana": {
+   "mod": 665223,
+   "file": 1835732
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

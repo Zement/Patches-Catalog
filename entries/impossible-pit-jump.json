@@ -1,0 +1,48 @@
+{
+ "id": "impossible-pit-jump",
+ "name": "Impossible Pit Jump",
+ "author": "maxblue",
+ "description": "makes a jump in 6-4 harder",
+ "version": "1.0",
+ "revision": 1,
+ "date": "2026-12-02",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/677719",
+  "upstream": "https://gamebanana.com/mods/677719",
+  "checked": "2026-12-02",
+  "tag": "impossible-pit-jump/1.0-1"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/impossible-pit-jump/1.0-1/impossible-pit-jump-1.0-1.zip",
+  "size": 6544200,
+  "sha256": "9a15b165928012a9a5031d8f37cba6e34feea9c3cc63d9731d2c79464b4988c3",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Impossible Jump",
+  "xml": "riivolution/Impossible Jump.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/Impossible Jump/Stage",
+  "texture": "/Impossible Jump/Stage/Texture",
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "repacked_from": "impossible_jump_mod.rar",
+  "gamebanana": {
+   "mod": 677719,
+   "file": 1703306
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

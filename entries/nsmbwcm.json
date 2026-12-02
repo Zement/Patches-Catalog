@@ -1,0 +1,48 @@
+{
+ "id": "nsmbwcm",
+ "name": "NSMBWCM",
+ "author": "Capers Team",
+ "description": "",
+ "version": "1.0",
+ "revision": 1,
+ "date": "2026-12-02",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/589369",
+  "upstream": "https://gamebanana.com/mods/589369",
+  "checked": "2026-12-02",
+  "tag": "nsmbwcm/1.0-1"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/nsmbwcm/1.0-1/nsmbwcm-1.0-1.zip",
+  "size": 202642999,
+  "sha256": "5dcfc8abb87b77007bd72902859a6faaf3aaa385bf834740954ae409effcb222",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Custom Music/NSMBWCM",
+  "xml": "Custom Music/riivolution/NSMBCM.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/NSMBWCM/Stage",
+  "texture": "/NSMBWCM/Stage/Texture",
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "repacked_from": "nsmbw_custom_music_94846.rar",
+  "gamebanana": {
+   "mod": 589369,
+   "file": 1428438
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

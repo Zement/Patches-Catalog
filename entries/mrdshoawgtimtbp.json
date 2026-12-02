@@ -1,0 +1,48 @@
+{
+ "id": "mrdshoawgtimtbp",
+ "name": "MRDSHOAWGTIMTBP",
+ "author": "MirrorRainbowDash",
+ "description": "the stupidest hack ever created",
+ "version": "1.0",
+ "revision": 1,
+ "date": "2026-12-02",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/667656",
+  "upstream": "https://gamebanana.com/mods/667656",
+  "checked": "2026-12-02",
+  "tag": "mrdshoawgtimtbp/1.0-1"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/mrdshoawgtimtbp/1.0-1/mrdshoawgtimtbp-1.0-1.zip",
+  "size": 190789622,
+  "sha256": "4f8dbe0801ca6d8c6cb20f6f0f4c9bf555c3d2e031975446d694585790549636",
+  "root": ""
+ },
+ "mod": {
+  "folder": "MirrorRainbowDash's Stupid Hack Of A Wii Game That Is Meant To Be Painful/MRDSHOAWGTIMTBP",
+  "xml": "MirrorRainbowDash's Stupid Hack Of A Wii Game That Is Meant To Be Painful/riivolution/PainWii.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/MRDSHOAWGTIMTBP/Stage/",
+  "texture": "/MRDSHOAWGTIMTBP/Stage/Texture/",
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "repacked_from": "mirrorrainbowdash_s_stupid_hack_of_a_wii_game_that_is_meant_to_be_painful.7z",
+  "gamebanana": {
+   "mod": 667656,
+   "file": 1670903
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

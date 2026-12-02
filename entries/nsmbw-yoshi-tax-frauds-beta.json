@@ -1,0 +1,48 @@
+{
+ "id": "nsmbw-yoshi-tax-frauds-beta",
+ "name": "NSMBW: Yoshi Tax Frauds [BETA]",
+ "author": "Nezu_1",
+ "description": "A brand new Rom Hack in development.",
+ "version": "0.1.2.1",
+ "revision": 1,
+ "date": "2026-12-02",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/531778",
+  "upstream": "https://gamebanana.com/mods/531778",
+  "checked": "2026-12-02",
+  "tag": "nsmbw-yoshi-tax-frauds-beta/0.1.2.1-1"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/nsmbw-yoshi-tax-frauds-beta/0.1.2.1-1/nsmbw-yoshi-tax-frauds-beta-0.1.2.1-1.zip",
+  "size": 8219639,
+  "sha256": "ec9da69126fdd188b0c6fbf0422b368cfbdc035278b04ab876d08da5f5eb40dd",
+  "root": ""
+ },
+ "mod": {
+  "folder": "NSMBW YTF",
+  "xml": "riivolution/NSMBW Yoshi tax Frauds.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/NSMBW YTF/Stage/",
+  "texture": "/NSMBW YTF/Stage/Texture",
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "repacked_from": "nsmbw_ytf_0121.rar",
+  "gamebanana": {
+   "mod": 531778,
+   "file": 1258964
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

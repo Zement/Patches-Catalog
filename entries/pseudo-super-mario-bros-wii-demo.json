@@ -1,0 +1,48 @@
+{
+ "id": "pseudo-super-mario-bros-wii-demo",
+ "name": "pseudo super mario bros wii (demo)",
+ "author": "fireball64",
+ "description": "new super mario bros wii but twisted",
+ "version": "1.0",
+ "revision": 1,
+ "date": "2026-12-02",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/734115",
+  "upstream": "https://gamebanana.com/mods/734115",
+  "checked": "2026-12-02",
+  "tag": "pseudo-super-mario-bros-wii-demo/1.0-1"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/pseudo-super-mario-bros-wii-demo/1.0-1/pseudo-super-mario-bros-wii-demo-1.0-1.zip",
+  "size": 233524,
+  "sha256": "9f4eb833a5d5cfdee24279bba411a2e3f7ef513378482276d41d4b50275a73cb",
+  "root": ""
+ },
+ "mod": {
+  "folder": "psmb demo/nsmb-p",
+  "xml": "psmb demo/riivolution/pseudo smbwii.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/nsmb-p/Stage/",
+  "texture": "/nsmb-p/Stage/Texture/",
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "repacked_from": "psmb.7z",
+  "gamebanana": {
+   "mod": 734115,
+   "file": 1869823
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

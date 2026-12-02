@@ -1,0 +1,48 @@
+{
+ "id": "lucid-dream-mario-wii-escape-2-africa",
+ "name": "Lucid Dream Mario Wii: Escape 2 Africa",
+ "author": "SmeckoGeck46",
+ "description": "This is your dream. Do what you want.",
+ "version": "3.1.6",
+ "revision": 1,
+ "date": "2026-12-02",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/615184",
+  "upstream": "https://gamebanana.com/mods/615184",
+  "checked": "2026-12-02",
+  "tag": "lucid-dream-mario-wii-escape-2-africa/3.1.6-1"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/lucid-dream-mario-wii-escape-2-africa/3.1.6-1/lucid-dream-mario-wii-escape-2-africa-3.1.6-1.zip",
+  "size": 778642861,
+  "sha256": "9f43665086fd29de11b740a79189e192fc970a3ef8e424270bdf3d90e8ed7abd",
+  "root": ""
+ },
+ "mod": {
+  "folder": "escape2africa_NSMBWer+",
+  "xml": "riivolution/NSMBWer+.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "nsmbwer-plus",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/escape2africa_NSMBWer+",
+  "stage": "Stage",
+  "texture": "Stage/Texture",
+  "code": "newer-custom",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "repacked_from": "ldmw_escape2africa_release_v3-1-6.7z",
+  "gamebanana": {
+   "mod": 615184,
+   "file": 1792711
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

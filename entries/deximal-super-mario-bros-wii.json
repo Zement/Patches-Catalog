@@ -1,0 +1,48 @@
+{
+ "id": "deximal-super-mario-bros-wii",
+ "name": "Deximal Super Mario Bros Wii",
+ "author": "NikoKarumi",
+ "description": "Deximal Mario Bros Wii",
+ "version": "DEMO",
+ "revision": 1,
+ "date": "2026-12-02",
+ "category": "demo",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/722508",
+  "upstream": "https://gamebanana.com/mods/722508",
+  "checked": "2026-12-02",
+  "tag": "deximal-super-mario-bros-wii/DEMO-1"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/deximal-super-mario-bros-wii/DEMO-1/deximal-super-mario-bros-wii-DEMO-1.zip",
+  "size": 94150228,
+  "sha256": "773cd72a7de4cc139a0d5e74e8b5fc1f3d3d5b9835ff881eb9c845e6f475afb8",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Dexmial Mario bros Wii DEMO/deximalmbw",
+  "xml": "Dexmial Mario bros Wii DEMO/riivolution/deximalmbw.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/deximalmbw/Stage",
+  "texture": "/deximalmbw/Stage/Texture",
+  "code": null,
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "repacked_from": "dexmial_mario_bros_wii_demo.rar",
+  "gamebanana": {
+   "mod": 722508,
+   "file": 1832029
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

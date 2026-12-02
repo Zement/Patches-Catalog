@@ -1,0 +1,48 @@
+{
+ "id": "nsmbw-chaos-edition",
+ "name": "NSMBW Chaos Edition",
+ "author": "Dread Modders",
+ "description": "True Chaos Is Here...",
+ "version": "3",
+ "revision": 1,
+ "date": "2026-12-02",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/581978",
+  "upstream": "https://gamebanana.com/mods/581978",
+  "checked": "2026-12-02",
+  "tag": "nsmbw-chaos-edition/3-1"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/nsmbw-chaos-edition/3-1/nsmbw-chaos-edition-3-1.zip",
+  "size": 249797388,
+  "sha256": "2f26bde99f89aba099b1c69f023a60e5e2377b2fa623d06e7b76eaa5c8d60f93",
+  "root": ""
+ },
+ "mod": {
+  "folder": "Chaos2024v3Multiplayer/Chaos",
+  "xml": "Chaos2024v3Multiplayer/riivolution/Chaos.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "xml_root": null,
+  "stage": "/Chaos/Stage",
+  "texture": "/Chaos/Stage/Texture",
+  "code": "loader",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "repacked_from": "chaos2024download.rar",
+  "gamebanana": {
+   "mod": 581978,
+   "file": 1401914
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}

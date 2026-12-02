@@ -1,0 +1,48 @@
+{
+ "id": "nsmbw-superstar-mode",
+ "name": "NSMBW Superstar Mode",
+ "author": "Dread Modders",
+ "description": "A New Challenge Arises",
+ "version": "V2.1",
+ "revision": 1,
+ "date": "2026-12-02",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/560625",
+  "upstream": "https://gamebanana.com/mods/560625",
+  "checked": "2026-12-02",
+  "tag": "nsmbw-superstar-mode/V2.1-1"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/nsmbw-superstar-mode/V2.1-1/nsmbw-superstar-mode-V2.1-1.zip",
+  "size": 491154382,
+  "sha256": "a7d29052e5aa27c38fa5112d0466862b73d49efa964447b5e443bdb0a969a259",
+  "root": ""
+ },
+ "mod": {
+  "folder": "SSMode Demo v2.1/SM Demo v2 Release/Mod/Superstar (Console)/Superstar",
+  "xml": "SSMode Demo v2.1/SM Demo v2 Release/Mod/Superstar (Console)/Riivolution/Superstar.xml"
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "newer-smbw",
+ "requires": [],
+ "metadata": {
+  "xml_root": "/Superstar",
+  "stage": "./Stage",
+  "texture": "./Stage/Texture",
+  "code": "newer-custom",
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "repacked_from": "ssmode_demo_v21.rar",
+  "gamebanana": {
+   "mod": 560625,
+   "file": 1478817
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ]
+}
