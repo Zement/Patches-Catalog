@@ -26,8 +26,13 @@ ICON_MAX_BYTES = 256 * 1024
 SOURCE_TYPES = ('hosted', 'linked-release', 'linked-source', 'external', 'none')
 DEFINITION_TYPES = ('in-mod', 'hosted', 'generated')
 #: `ongoing`: a mod in development, listed without a download (source.type
-#: "none"); its page in links when it has one
-CATEGORIES = ('mod', 'demo', 'base', 'ongoing')
+#: "none"); its page in links when it has one. `assets`: an asset swap - new
+#: looks or sounds, no levels; Reginald installs it on top of the game's levels
+CATEGORIES = ('mod', 'demo', 'base', 'ongoing', 'assets')
+#: A disc path a `mod.map` item may name: "/" (a game data root), or a path in
+#: one of the game's own folders
+MAP_TO = re.compile(r'^/((Effect|Env|EU|US|JP|KR|TW|CN|HomeButton2|Layout|MovieDemo|Object|Replay'
+                    r'|Sound|Stage|WorldMap|Maps|LevelSamples)(/[^/<>:"|?*]+)*)?$', re.I)
 #: Where a mod is known from (`listed`): the Horizon wiki, the NSMB Hacking
 #: Domain and Horizon Discord servers, GitHub, the archive.org mirror,
 #: GameBanana's NSMBW mods
@@ -82,7 +87,15 @@ def problems(entry, filename, ids):
     if download.get('sha256') and not SHA256.match(download['sha256']):
         found.append('download.sha256: 64 hex digits')
     mod = entry.get('mod') or {}
-    if not mod.get('folder') or not mod.get('xml'):
+    if mod.get('map') is not None:
+        # No XML of its own: Reginald writes it, from where the files go
+        if mod.get('xml') or not ID.match(str(mod.get('folder', '')).lower().replace('_', '-')):
+            found.append('mod with a map: mod.folder a plain folder name, no mod.xml')
+        items = mod['map'] if isinstance(mod['map'], list) else []
+        if not items or any(not isinstance(i, dict) or not isinstance(i.get('from'), str)
+                            or not MAP_TO.match(str(i.get('to', ''))) for i in items):
+            found.append('mod.map: a list of {"from": path in the download, "to": "/" or a disc path}')
+    elif not mod.get('folder') or not mod.get('xml'):
         found.append('mod.folder and mod.xml: paths in the download')
     definition = entry.get('definition') or {}
     if definition.get('type') not in DEFINITION_TYPES:

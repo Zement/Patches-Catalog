@@ -60,6 +60,15 @@ one from raw.githubusercontent.com. The resolver writes the list whenever it mov
 pin (`scripts/list_files.py` by hand); the build adds it to its entry as
 `download.files` with its sha256, and leaves out a list made for another commit.
 
+**A mod without a Riivolution XML of its own** - game folders or an extracted disc
+in a zip, a single level, an asset swap whose XML only replaces files by name - is
+laid out by its entry: `mod.map` lists where its files go, `{"from": <path in the
+download>, "to": <disc path>}`. `to` is a file (`/Stage/08-03.arc`), a folder
+(`/Object`), or `/` for a game data root, of which only the game's own folders are
+taken (Stage, Object, Sound, Layout, EU, US...; not a `Stage_backup`). `mod.folder`
+is then a plain folder name, and Reginald writes the XML. Needs a Reginald that knows
+`mod.map` (E-c2).
+
 **Where the Reginald patch definition comes from** (`definition.type`):
 
 | Type | Meaning |
@@ -78,10 +87,13 @@ version strings are too inconsistent between authors to be compared.
 
 `category`: `mod` (a mod to play), `demo` (an unfinished release), `base` (a base to
 build mods on - NSMBWer+, PropelParts, NewerGEM), `ongoing` (a mod in development,
-listed without a download). `length`, from the Horizon wiki:
+listed without a download), `assets` (an asset swap: new characters, backgrounds,
+objects or music, no levels of its own - Reginald installs it on top of the game's
+levels, copied into its own Stage folder, so they are edited and test-played with the
+swap's look and the game's own stay untouched). `length`, from the Horizon wiki:
 `short` (1-2 worlds), `medium` (3-5), `long` (6-7), `full` (8+), or `null`. Only mods
-with levels are listed: a Riivolution mod without a Stage folder (a practice tool, a
-character model) has nothing to edit.
+with levels are listed, and asset swaps: a practice tool or a code-only mod has
+nothing to edit.
 
 An `ongoing` entry has `source.type` `none` and no `download`, `mod` or `definition`.
 Reginald shows it with an Open Page button for its first page in `links` (`website`,

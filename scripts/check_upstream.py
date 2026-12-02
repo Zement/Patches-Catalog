@@ -30,6 +30,7 @@ DUE_DAYS = 80          # a quarter, give or take: the workflow runs every 3 mont
 USER_AGENT = 'Reginald'
 GAMEBANANA_API = ('https://gamebanana.com/apiv11/Mod/%d'
                   '?_csvProperties=_sName,_sVersion,_sProfileUrl,_aFiles')
+SAME_UPLOAD = 3600     # seconds: files added this close together are one release
 
 
 def entries():
@@ -52,7 +53,8 @@ def gamebanana_news(e):
     if not mine:
         return 'our file %d is gone; files now: %s' % (
             ours['file'], ', '.join(f['_sFile'] for f in files) or 'none')
-    newer = [f for f in files if f['_tsDateAdded'] > mine[0]['_tsDateAdded']]
+    # Within an hour of ours: the same upload (a variant, a music pack)
+    newer = [f for f in files if f['_tsDateAdded'] > mine[0]['_tsDateAdded'] + SAME_UPLOAD]
     if not newer:
         return None
     return 'newer: %s (version %s)' % (', '.join(
