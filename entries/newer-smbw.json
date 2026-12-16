@@ -4,16 +4,16 @@
  "author": "Newer Team, Treeki, Skawo, Tempus, megazig, Pop006",
  "description": "Newer Super Mario Bros. Wii is a fan-made hack for New Super Mario Bros. Wii, a 2D platformer released for the Wii in 2009. Newer, a \"full unofficial sequel\", has new levels, graphics, music, enemies, and other features, in addition to a greater level amount than the vanilla game. Newer was released on June 7th, 2013.",
  "version": "1.30",
- "revision": 2,
- "date": "2026-11-21",
+ "revision": 3,
+ "date": "2026-12-16",
  "category": "mod",
  "length": "full",
  "source": {
   "type": "hosted",
-  "tag": "newer-smbw/1.30-2"
+  "tag": "newer-smbw/1.30-3"
  },
  "download": {
-  "url": "https://github.com/Zement/Patches-Catalog/releases/download/newer-smbw/1.30-2/newer-smbw-1.30-2.zip",
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/newer-smbw/1.30-3/newer-smbw-1.30-3.zip",
   "size": 507532428,
   "sha256": "638691add6bdaeb053f5295d8a661878ca720c7d0cc2381136152ea3913ce23c",
   "root": ""
@@ -24,8 +24,8 @@
  },
  "definition": {
   "type": "hosted",
-  "url": "https://github.com/Zement/Patches-Catalog/releases/download/newer-smbw/1.30-2/newer-smbw-patch-1.30-2.zip",
-  "sha256": "72846fd5b0e99f47765f1fdfde21e8fde6fde3f07c58b0fa30b0495b3625712e",
+  "url": "https://github.com/Zement/Patches-Catalog/releases/download/newer-smbw/1.30-3/newer-smbw-patch-1.30-3.zip",
+  "sha256": "e0ae4ec5c4ce7904aed611b0c338bfa6ec0960e09b1f082ce4f96dcac79f3fc9",
   "folder": "NewerSMBW"
  },
  "base": "retail",
