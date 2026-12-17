@@ -1,0 +1,57 @@
+{
+ "id": "stanley-in-nsmb-wii",
+ "name": "Stanley in NSMB Wii",
+ "author": "Simplejack615",
+ "description": "Every copy of NSMB Wii is personalized",
+ "version": "",
+ "revision": 1,
+ "date": "2025-08-02",
+ "category": "assets",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/610959"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1489261",
+  "size": 1354717,
+  "sha256": null,
+  "md5": "7bb57ee167ec85b56b221d7c48985ce2",
+  "root": ""
+ },
+ "mod": {
+  "folder": "StanleyInNSMBW",
+  "map": [
+   {
+    "from": "Stanley in NSMBW/Stanley in NSMBW/Mario",
+    "to": "/"
+   },
+   {
+    "from": "Stanley in NSMBW/Stanley in NSMBW/Luigi",
+    "to": "/"
+   },
+   {
+    "from": "Stanley in NSMBW/Stanley in NSMBW/Toads",
+    "to": "/"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own); Mario, Luigi and the Toads in one",
+  "gamebanana": {
+   "mod": 610959,
+   "file": 1489261
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

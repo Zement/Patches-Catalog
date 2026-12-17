@@ -1,0 +1,50 @@
+{
+ "id": "impossible-level",
+ "name": "impossible level",
+ "author": "aqua21",
+ "description": "possible im",
+ "version": "69",
+ "revision": 1,
+ "date": "2023-08-14",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/462474",
+  "upstream": "https://gamebanana.com/mods/462474",
+  "checked": "2026-12-02"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases (pending)",
+  "size": 306,
+  "sha256": null,
+  "root": ""
+ },
+ "mod": {
+  "folder": "ImpossibleLevel",
+  "map": [
+   {
+    "from": "01-01.arc",
+    "to": "/Stage/01-01.arc"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own)",
+  "gamebanana": {
+   "mod": 462474,
+   "file": 1037049
+  },
+  "repacked_from": "01-01_aad45.7z"
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

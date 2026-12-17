@@ -1,0 +1,53 @@
+{
+ "id": "blue-toad-over-yellow-toad",
+ "name": "Blue Toad over Yellow Toad",
+ "author": "Simplejack615",
+ "description": "",
+ "version": "2.0",
+ "revision": 1,
+ "date": "2025-05-22",
+ "category": "assets",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/594739"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1443319",
+  "size": 1500206,
+  "sha256": null,
+  "md5": "d380e12b0f953cb2cdb11f03fda571ee",
+  "root": ""
+ },
+ "mod": {
+  "folder": "BlueToadOverYellowToad",
+  "map": [
+   {
+    "from": "Blue Toad over Yellow Toad (2.0)/Blue_Toad_over_Yellow_Toad/Blue_Toad",
+    "to": "/"
+   },
+   {
+    "from": "Blue Toad over Yellow Toad (2.0)/Blue_Toad_over_Yellow_Toad/No_Yellow_Toad",
+    "to": "/"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own); version 2.0 with its new symbols; \"Yellow Toad over Blue Toad\" is the same upload's other way round",
+  "gamebanana": {
+   "mod": 594739,
+   "file": 1443319
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

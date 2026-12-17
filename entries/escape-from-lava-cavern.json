@@ -1,0 +1,49 @@
+{
+ "id": "escape-from-lava-cavern",
+ "name": "Escape From Lava Cavern",
+ "author": "Wergtum",
+ "description": "",
+ "version": "",
+ "revision": 1,
+ "date": "2021-07-04",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/301538"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/606106",
+  "size": 26573,
+  "sha256": null,
+  "md5": "7ba3c001ec9e92e00d6e01afb9afb99d",
+  "root": ""
+ },
+ "mod": {
+  "folder": "EscapeFromLavaCavern",
+  "map": [
+   {
+    "from": "Escape From Lava Cavern.arc",
+    "to": "/Stage/08-03.arc"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own); its readme: \"only works properly in World 8-3\"",
+  "gamebanana": {
+   "mod": 301538,
+   "file": 606106
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "trash-mario-wii",
+ "name": "trash mario wii",
+ "author": "supermariogalaxy7243",
+ "description": "trash mario wii",
+ "version": "0.0.5",
+ "revision": 1,
+ "date": "2026-05-03",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/659705"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1692223",
+  "size": 707222303,
+  "sha256": null,
+  "md5": "9d14b28f6320c46b56143cd2a75252e4",
+  "root": ""
+ },
+ "mod": {
+  "folder": "TrashMarioWii",
+  "map": [
+   {
+    "from": "trash mario wii/DATA/files",
+    "to": "/"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own); an extracted disc: its main.dol is not used",
+  "gamebanana": {
+   "mod": 659705,
+   "file": 1692223
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

@@ -1,0 +1,97 @@
+{
+ "id": "amogus-super-mario-bros-wii",
+ "name": "Amogus Super Mario Bros. Wii",
+ "author": "Evan1616",
+ "description": "",
+ "version": "1.1.1",
+ "revision": 1,
+ "date": "2026-02-18",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/654216"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1628605",
+  "size": 15938712,
+  "sha256": null,
+  "md5": "6d281c693c056905d18051cc7aacea25",
+  "root": ""
+ },
+ "mod": {
+  "folder": "AmogusSMBW",
+  "map": [
+   {
+    "from": "Amogus Super Mario Bros. Wii/racine/01-01.arc",
+    "to": "/Stage/01-01.arc"
+   },
+   {
+    "from": "Amogus Super Mario Bros. Wii/racine/01-02.arc",
+    "to": "/Stage/01-02.arc"
+   },
+   {
+    "from": "Amogus Super Mario Bros. Wii/racine/01-03.arc",
+    "to": "/Stage/01-03.arc"
+   },
+   {
+    "from": "Amogus Super Mario Bros. Wii/racine/01-04.arc",
+    "to": "/Stage/01-04.arc"
+   },
+   {
+    "from": "Amogus Super Mario Bros. Wii/racine/01-22.arc",
+    "to": "/Stage/01-22.arc"
+   },
+   {
+    "from": "Amogus Super Mario Bros. Wii/racine/01-40.arc",
+    "to": "/Stage/01-40.arc"
+   },
+   {
+    "from": "Amogus Super Mario Bros. Wii/racine/01-41.arc",
+    "to": "/Stage/01-41.arc"
+   },
+   {
+    "from": "Amogus Super Mario Bros. Wii/racine/openingTitle.arc",
+    "to": "/EU/Layout/openingTitle/openingTitle.arc"
+   },
+   {
+    "from": "Amogus Super Mario Bros. Wii/racine/openingTitle.arc",
+    "to": "/US/Layout/openingTitle/openingTitle.arc"
+   },
+   {
+    "from": "Amogus Super Mario Bros. Wii/racine/openingTitle.arc",
+    "to": "/JP/Layout/openingTitle/openingTitle.arc"
+   },
+   {
+    "from": "Amogus Super Mario Bros. Wii/racine/select_map01_nohara_lr.n.32.brstm",
+    "to": "/Sound/stream/select_map01_nohara_lr.n.32.brstm"
+   },
+   {
+    "from": "Amogus Super Mario Bros. Wii/racine/STRM_BGM_MENU.brstm",
+    "to": "/Sound/stream/STRM_BGM_MENU.brstm"
+   },
+   {
+    "from": "Amogus Super Mario Bros. Wii/racine/title_lr.ry.32.brstm",
+    "to": "/Sound/stream/title_lr.ry.32.brstm"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own)",
+  "gamebanana": {
+   "mod": 654216,
+   "file": 1628605
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "fury-bowsette",
+ "name": "Fury Bowsette",
+ "author": "om21601f",
+ "description": "",
+ "version": "",
+ "revision": 1,
+ "date": "2021-04-30",
+ "category": "assets",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/151166"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/561621",
+  "size": 68892659,
+  "sha256": null,
+  "md5": "9d4ad03ca25f4439c2f54d0b1500ee1b",
+  "root": ""
+ },
+ "mod": {
+  "folder": "FuryBowsette",
+  "map": [
+   {
+    "from": "Bowsette(Fury)",
+    "to": "/"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own)",
+  "gamebanana": {
+   "mod": 151166,
+   "file": 561621
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

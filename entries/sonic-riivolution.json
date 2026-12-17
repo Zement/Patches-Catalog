@@ -1,0 +1,49 @@
+{
+ "id": "sonic-riivolution",
+ "name": "Sonic Riivolution",
+ "author": "Simplejack615",
+ "description": "Sanic Da Hedgehog",
+ "version": "",
+ "revision": 1,
+ "date": "2025-06-28",
+ "category": "assets",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/603379"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1467052",
+  "size": 734941,
+  "sha256": null,
+  "md5": "77007694414c8a04b9b7bb41c64b3d8a",
+  "root": ""
+ },
+ "mod": {
+  "folder": "SonicOverMario",
+  "map": [
+   {
+    "from": "Sonic over Mario/Sonic_over_Mario/Mario",
+    "to": "/"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own); without its optional alternative animations",
+  "gamebanana": {
+   "mod": 603379,
+   "file": 1467052
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

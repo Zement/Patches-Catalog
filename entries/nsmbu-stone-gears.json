@@ -1,0 +1,49 @@
+{
+ "id": "nsmbu-stone-gears",
+ "name": "NSMBU Stone Gears",
+ "author": "LucasD10",
+ "description": "",
+ "version": "",
+ "revision": 1,
+ "date": "2025-02-25",
+ "category": "assets",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/577778"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1389168",
+  "size": 196126,
+  "sha256": null,
+  "md5": "a58202a5e06ce28a079ff782309e60c2",
+  "root": ""
+ },
+ "mod": {
+  "folder": "StoneGears",
+  "map": [
+   {
+    "from": "obj_gear.arc",
+    "to": "/Object/obj_gear.arc"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own)",
+  "gamebanana": {
+   "mod": 577778,
+   "file": 1389168
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

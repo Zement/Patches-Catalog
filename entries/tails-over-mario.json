@@ -1,0 +1,50 @@
+{
+ "id": "tails-over-mario",
+ "name": "tails over mario",
+ "author": "marioandsonicguy1",
+ "description": "fox boi in nsmbw",
+ "version": "",
+ "revision": 1,
+ "date": "2023-07-11",
+ "category": "assets",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "page": "https://gamebanana.com/mods/455361",
+  "upstream": "https://gamebanana.com/mods/455361",
+  "checked": "2026-12-02"
+ },
+ "download": {
+  "url": "https://github.com/Zement/Patches-Catalog/releases (pending)",
+  "size": 417644,
+  "sha256": null,
+  "root": ""
+ },
+ "mod": {
+  "folder": "TailsOverMario",
+  "map": [
+   {
+    "from": "tails over mario/Mario.arc",
+    "to": "/Object/Mario.arc"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own)",
+  "gamebanana": {
+   "mod": 455361,
+   "file": 1016953
+  },
+  "repacked_from": "tails_over_mario.rar"
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

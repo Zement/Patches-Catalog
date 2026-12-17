@@ -1,0 +1,49 @@
+{
+ "id": "super-wario-bros-wii",
+ "name": "Super wario bros wii",
+ "author": "Monksean4",
+ "description": "",
+ "version": "2",
+ "revision": 1,
+ "date": "2023-12-07",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/482912"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1098680",
+  "size": 316986827,
+  "sha256": null,
+  "md5": "9b8a1c305ed5e30caadfb3664b699785",
+  "root": ""
+ },
+ "mod": {
+  "folder": "WaluigiWarioMod",
+  "map": [
+   {
+    "from": "waluigi+wario mod/DATA/files",
+    "to": "/"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own); an extracted disc: its main.dol is not used",
+  "gamebanana": {
+   "mod": 482912,
+   "file": 1098680
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

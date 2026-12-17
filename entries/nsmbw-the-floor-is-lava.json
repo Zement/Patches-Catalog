@@ -1,0 +1,49 @@
+{
+ "id": "nsmbw-the-floor-is-lava",
+ "name": "NSMBW The Floor is Lava",
+ "author": "Flaheo_60SC",
+ "description": "",
+ "version": "V2",
+ "revision": 1,
+ "date": "2026-11-14",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/674899"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1888983",
+  "size": 6068656,
+  "sha256": null,
+  "md5": "e41838cd912f37d182556dcd1a38cdb1",
+  "root": ""
+ },
+ "mod": {
+  "folder": "TheFloorisLava",
+  "map": [
+   {
+    "from": "NSMBW The Floor Is Lava V2/TheFloorisLava",
+    "to": "/"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own)",
+  "gamebanana": {
+   "mod": 674899,
+   "file": 1888983
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

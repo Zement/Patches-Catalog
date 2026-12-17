@@ -1,0 +1,49 @@
+{
+ "id": "forestal-backgrounds",
+ "name": "Forestal Backgrounds",
+ "author": "Bruh de la Boi",
+ "description": "",
+ "version": "",
+ "revision": 1,
+ "date": "2024-07-15",
+ "category": "assets",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/528028"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1236469",
+  "size": 2301248,
+  "sha256": null,
+  "md5": "7da25faf6ef5286f1627c9b61e7b5a19",
+  "root": ""
+ },
+ "mod": {
+  "folder": "ForestalBackgrounds",
+  "map": [
+   {
+    "from": "",
+    "to": "/Object"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own)",
+  "gamebanana": {
+   "mod": 528028,
+   "file": 1236469
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

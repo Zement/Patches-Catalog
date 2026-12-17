@@ -1,0 +1,49 @@
+{
+ "id": "super-penguin-bros-mod",
+ "name": "Super Penguin Bros Mod",
+ "author": "Wergtum",
+ "description": "Christmas Special",
+ "version": "",
+ "revision": 1,
+ "date": "2021-06-23",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/298197"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/598363",
+  "size": 317196699,
+  "sha256": null,
+  "md5": "1db22632de54e25b427ee14ab327afd5",
+  "root": ""
+ },
+ "mod": {
+  "folder": "SuperPenguinBros",
+  "map": [
+   {
+    "from": "Super Penguin Bros/files",
+    "to": "/"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own); an extracted disc: its main.dol is not used",
+  "gamebanana": {
+   "mod": 298197,
+   "file": 598363
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "different-yoshi-colors",
+ "name": "Different Yoshi Colors",
+ "author": "sillethings",
+ "description": "New Different Yoshi Colors",
+ "version": "",
+ "revision": 1,
+ "date": "2024-10-14",
+ "category": "assets",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/548510"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1299101",
+  "size": 155465,
+  "sha256": null,
+  "md5": "69b9fa587ccf47047290994428b92667",
+  "root": ""
+ },
+ "mod": {
+  "folder": "YoshiColors",
+  "map": [
+   {
+    "from": "Yoshi Colors/Yoshi Colors/Object",
+    "to": "/Object"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own)",
+  "gamebanana": {
+   "mod": 548510,
+   "file": 1299101
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

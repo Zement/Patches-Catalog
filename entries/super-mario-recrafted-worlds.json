@@ -1,0 +1,49 @@
+{
+ "id": "super-mario-recrafted-worlds",
+ "name": "Super Mario: Recrafted Worlds",
+ "author": "cool_man5467",
+ "description": "Super Mario: Recrafted Worlds",
+ "version": "2.0.1",
+ "revision": 1,
+ "date": "2025-11-26",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/627183"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/1569176",
+  "size": 52599805,
+  "sha256": null,
+  "md5": "dbe6de3f2054a2e0aea073ea16cafe7b",
+  "root": ""
+ },
+ "mod": {
+  "folder": "SMRW",
+  "map": [
+   {
+    "from": "SMRW",
+    "to": "/"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own); its *_backup folders are left out",
+  "gamebanana": {
+   "mod": 627183,
+   "file": 1569176
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

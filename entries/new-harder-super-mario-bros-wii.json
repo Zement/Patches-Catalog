@@ -1,0 +1,49 @@
+{
+ "id": "new-harder-super-mario-bros-wii",
+ "name": "New Harder Super Mario Bros. Wii",
+ "author": "HarderSMBTeam",
+ "description": "An even harder NSMBW!",
+ "version": "",
+ "revision": 1,
+ "date": "2022-03-01",
+ "category": "mod",
+ "length": null,
+ "source": {
+  "type": "hosted",
+  "host": "gamebanana",
+  "page": "https://gamebanana.com/mods/361410"
+ },
+ "download": {
+  "url": "https://gamebanana.com/dl/757448",
+  "size": 314471211,
+  "sha256": null,
+  "md5": "15bda3ddb699aa1f1cbe49a62e414792",
+  "root": ""
+ },
+ "mod": {
+  "folder": "NHSMBW",
+  "map": [
+   {
+    "from": "NHSMBW",
+    "to": "/"
+   }
+  ]
+ },
+ "definition": {
+  "type": "generated"
+ },
+ "base": "retail",
+ "requires": [],
+ "metadata": {
+  "found_by": "E-c2.0 GameBanana category 4392",
+  "layout": "mapped by the catalog (no XML of its own)",
+  "gamebanana": {
+   "mod": 361410,
+   "file": 757448
+  }
+ },
+ "listed": [
+  "gamebanana"
+ ],
+ "reginald": "0.96.7"
+}

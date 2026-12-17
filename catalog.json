@@ -99,6 +99,103 @@
    }
   },
   {
+   "id": "amogus-super-mario-bros-wii",
+   "name": "Amogus Super Mario Bros. Wii",
+   "author": "Evan1616",
+   "description": "",
+   "version": "1.1.1",
+   "revision": 1,
+   "date": "2026-02-18",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/654216"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1628605",
+    "size": 15938712,
+    "sha256": null,
+    "md5": "6d281c693c056905d18051cc7aacea25",
+    "root": ""
+   },
+   "mod": {
+    "folder": "AmogusSMBW",
+    "map": [
+     {
+      "from": "Amogus Super Mario Bros. Wii/racine/01-01.arc",
+      "to": "/Stage/01-01.arc"
+     },
+     {
+      "from": "Amogus Super Mario Bros. Wii/racine/01-02.arc",
+      "to": "/Stage/01-02.arc"
+     },
+     {
+      "from": "Amogus Super Mario Bros. Wii/racine/01-03.arc",
+      "to": "/Stage/01-03.arc"
+     },
+     {
+      "from": "Amogus Super Mario Bros. Wii/racine/01-04.arc",
+      "to": "/Stage/01-04.arc"
+     },
+     {
+      "from": "Amogus Super Mario Bros. Wii/racine/01-22.arc",
+      "to": "/Stage/01-22.arc"
+     },
+     {
+      "from": "Amogus Super Mario Bros. Wii/racine/01-40.arc",
+      "to": "/Stage/01-40.arc"
+     },
+     {
+      "from": "Amogus Super Mario Bros. Wii/racine/01-41.arc",
+      "to": "/Stage/01-41.arc"
+     },
+     {
+      "from": "Amogus Super Mario Bros. Wii/racine/openingTitle.arc",
+      "to": "/EU/Layout/openingTitle/openingTitle.arc"
+     },
+     {
+      "from": "Amogus Super Mario Bros. Wii/racine/openingTitle.arc",
+      "to": "/US/Layout/openingTitle/openingTitle.arc"
+     },
+     {
+      "from": "Amogus Super Mario Bros. Wii/racine/openingTitle.arc",
+      "to": "/JP/Layout/openingTitle/openingTitle.arc"
+     },
+     {
+      "from": "Amogus Super Mario Bros. Wii/racine/select_map01_nohara_lr.n.32.brstm",
+      "to": "/Sound/stream/select_map01_nohara_lr.n.32.brstm"
+     },
+     {
+      "from": "Amogus Super Mario Bros. Wii/racine/STRM_BGM_MENU.brstm",
+      "to": "/Sound/stream/STRM_BGM_MENU.brstm"
+     },
+     {
+      "from": "Amogus Super Mario Bros. Wii/racine/title_lr.ry.32.brstm",
+      "to": "/Sound/stream/title_lr.ry.32.brstm"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own)",
+    "gamebanana": {
+     "mod": 654216,
+     "file": 1628605
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
+  },
+  {
    "id": "andy-afros-8-new-super-mario-bros-wii",
    "name": "Andy Afros 8 New Super Mario Bros.Wii",
    "author": "",
@@ -328,6 +425,59 @@
     "path": "icons/beyond-smbw.png",
     "sha256": "627a926e83066502a322e4040019e76711bbf91e5a9cca0a6aec4064f859c89f"
    }
+  },
+  {
+   "id": "blue-toad-over-yellow-toad",
+   "name": "Blue Toad over Yellow Toad",
+   "author": "Simplejack615",
+   "description": "",
+   "version": "2.0",
+   "revision": 1,
+   "date": "2025-05-22",
+   "category": "assets",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/594739"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1443319",
+    "size": 1500206,
+    "sha256": null,
+    "md5": "d380e12b0f953cb2cdb11f03fda571ee",
+    "root": ""
+   },
+   "mod": {
+    "folder": "BlueToadOverYellowToad",
+    "map": [
+     {
+      "from": "Blue Toad over Yellow Toad (2.0)/Blue_Toad_over_Yellow_Toad/Blue_Toad",
+      "to": "/"
+     },
+     {
+      "from": "Blue Toad over Yellow Toad (2.0)/Blue_Toad_over_Yellow_Toad/No_Yellow_Toad",
+      "to": "/"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own); version 2.0 with its new symbols; \"Yellow Toad over Blue Toad\" is the same upload's other way round",
+    "gamebanana": {
+     "mod": 594739,
+     "file": 1443319
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
   },
   {
    "id": "bowsers-new-recruit",
@@ -1192,6 +1342,55 @@
    }
   },
   {
+   "id": "different-yoshi-colors",
+   "name": "Different Yoshi Colors",
+   "author": "sillethings",
+   "description": "New Different Yoshi Colors",
+   "version": "",
+   "revision": 1,
+   "date": "2024-10-14",
+   "category": "assets",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/548510"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1299101",
+    "size": 155465,
+    "sha256": null,
+    "md5": "69b9fa587ccf47047290994428b92667",
+    "root": ""
+   },
+   "mod": {
+    "folder": "YoshiColors",
+    "map": [
+     {
+      "from": "Yoshi Colors/Yoshi Colors/Object",
+      "to": "/Object"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own)",
+    "gamebanana": {
+     "mod": 548510,
+     "file": 1299101
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
+  },
+  {
    "id": "epic-super-bowser-world",
    "name": "Epic Super Bowser World",
    "author": "Leplap, Weland",
@@ -1236,6 +1435,55 @@
     "path": "icons/epic-super-bowser-world.png",
     "sha256": "92eeec80a5138434bbb9efa52bf52daeff981414a1612ce2db8ea3d6666818a7"
    }
+  },
+  {
+   "id": "escape-from-lava-cavern",
+   "name": "Escape From Lava Cavern",
+   "author": "Wergtum",
+   "description": "",
+   "version": "",
+   "revision": 1,
+   "date": "2021-07-04",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/301538"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/606106",
+    "size": 26573,
+    "sha256": null,
+    "md5": "7ba3c001ec9e92e00d6e01afb9afb99d",
+    "root": ""
+   },
+   "mod": {
+    "folder": "EscapeFromLavaCavern",
+    "map": [
+     {
+      "from": "Escape From Lava Cavern.arc",
+      "to": "/Stage/08-03.arc"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own); its readme: \"only works properly in World 8-3\"",
+    "gamebanana": {
+     "mod": 301538,
+     "file": 606106
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
   },
   {
    "id": "evil-dark-moon",
@@ -1352,6 +1600,55 @@
    }
   },
   {
+   "id": "forestal-backgrounds",
+   "name": "Forestal Backgrounds",
+   "author": "Bruh de la Boi",
+   "description": "",
+   "version": "",
+   "revision": 1,
+   "date": "2024-07-15",
+   "category": "assets",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/528028"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1236469",
+    "size": 2301248,
+    "sha256": null,
+    "md5": "7da25faf6ef5286f1627c9b61e7b5a19",
+    "root": ""
+   },
+   "mod": {
+    "folder": "ForestalBackgrounds",
+    "map": [
+     {
+      "from": "",
+      "to": "/Object"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own)",
+    "gamebanana": {
+     "mod": 528028,
+     "file": 1236469
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
+  },
+  {
    "id": "forever-alone-beta",
    "name": "Forever Alone (BETA)",
    "author": "",
@@ -1396,6 +1693,55 @@
     "path": "icons/forever-alone-beta.png",
     "sha256": "a00042252efdbcdbba004a8e05342758af84a4cb94aee46136007cb72629ffa5"
    }
+  },
+  {
+   "id": "fury-bowsette",
+   "name": "Fury Bowsette",
+   "author": "om21601f",
+   "description": "",
+   "version": "",
+   "revision": 1,
+   "date": "2021-04-30",
+   "category": "assets",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/151166"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/561621",
+    "size": 68892659,
+    "sha256": null,
+    "md5": "9d4ad03ca25f4439c2f54d0b1500ee1b",
+    "root": ""
+   },
+   "mod": {
+    "folder": "FuryBowsette",
+    "map": [
+     {
+      "from": "Bowsette(Fury)",
+      "to": "/"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own)",
+    "gamebanana": {
+     "mod": 151166,
+     "file": 561621
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
   },
   {
    "id": "ghostly-super-ghost-boos-wii",
@@ -1557,6 +1903,56 @@
     "path": "icons/harder-mario-bros-wii.png",
     "sha256": "62398d3688231ab3b2307e89d87096b55447703ccb611a6361e4de9ab593447b"
    }
+  },
+  {
+   "id": "impossible-level",
+   "name": "impossible level",
+   "author": "aqua21",
+   "description": "possible im",
+   "version": "69",
+   "revision": 1,
+   "date": "2023-08-14",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/462474",
+    "upstream": "https://gamebanana.com/mods/462474",
+    "checked": "2026-12-02"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases (pending)",
+    "size": 306,
+    "sha256": null,
+    "root": ""
+   },
+   "mod": {
+    "folder": "ImpossibleLevel",
+    "map": [
+     {
+      "from": "01-01.arc",
+      "to": "/Stage/01-01.arc"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own)",
+    "gamebanana": {
+     "mod": 462474,
+     "file": 1037049
+    },
+    "repacked_from": "01-01_aad45.7z"
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
   },
   {
    "id": "impossible-new-super-mario-bros-wii",
@@ -2689,6 +3085,55 @@
     "path": "icons/new-epic-super-ultimate-64-minecraft.png",
     "sha256": "010f27f35b42fa269b85c40442b331e3574317b4fb68c862ad4585f9e4ec5617"
    }
+  },
+  {
+   "id": "new-harder-super-mario-bros-wii",
+   "name": "New Harder Super Mario Bros. Wii",
+   "author": "HarderSMBTeam",
+   "description": "An even harder NSMBW!",
+   "version": "",
+   "revision": 1,
+   "date": "2022-03-01",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/361410"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/757448",
+    "size": 314471211,
+    "sha256": null,
+    "md5": "15bda3ddb699aa1f1cbe49a62e414792",
+    "root": ""
+   },
+   "mod": {
+    "folder": "NHSMBW",
+    "map": [
+     {
+      "from": "NHSMBW",
+      "to": "/"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own)",
+    "gamebanana": {
+     "mod": 361410,
+     "file": 757448
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
   },
   {
    "id": "new-mario-bros-cannon",
@@ -5079,6 +5524,55 @@
    ]
   },
   {
+   "id": "nsmbu-stone-gears",
+   "name": "NSMBU Stone Gears",
+   "author": "LucasD10",
+   "description": "",
+   "version": "",
+   "revision": 1,
+   "date": "2025-02-25",
+   "category": "assets",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/577778"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1389168",
+    "size": 196126,
+    "sha256": null,
+    "md5": "a58202a5e06ce28a079ff782309e60c2",
+    "root": ""
+   },
+   "mod": {
+    "folder": "StoneGears",
+    "map": [
+     {
+      "from": "obj_gear.arc",
+      "to": "/Object/obj_gear.arc"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own)",
+    "gamebanana": {
+     "mod": 577778,
+     "file": 1389168
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
+  },
+  {
    "id": "nsmbw-quebec-edition",
    "name": "NSMBW - QUEBEC EDITION",
    "author": "",
@@ -5273,6 +5767,55 @@
     "path": "icons/nsmbw-superstar-mode.png",
     "sha256": "422f60244f586e7dfaae847cfb63b004f2333ccf0d33be9abaddcc02b1b0ed9d"
    }
+  },
+  {
+   "id": "nsmbw-the-floor-is-lava",
+   "name": "NSMBW The Floor is Lava",
+   "author": "Flaheo_60SC",
+   "description": "",
+   "version": "V2",
+   "revision": 1,
+   "date": "2026-11-14",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/674899"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1888983",
+    "size": 6068656,
+    "sha256": null,
+    "md5": "e41838cd912f37d182556dcd1a38cdb1",
+    "root": ""
+   },
+   "mod": {
+    "folder": "TheFloorisLava",
+    "map": [
+     {
+      "from": "NSMBW The Floor Is Lava V2/TheFloorisLava",
+      "to": "/"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own)",
+    "gamebanana": {
+     "mod": 674899,
+     "file": 1888983
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
   },
   {
    "id": "nsmbw-the-green-stars",
@@ -6312,6 +6855,112 @@
     "path": "icons/snowy-super-mario-bros-wii-updated.png",
     "sha256": "eec5544cb7acad4f1bc75edd18db4aee4d7fb908e8341d0816d609d269db1ebc"
    }
+  },
+  {
+   "id": "sonic-riivolution",
+   "name": "Sonic Riivolution",
+   "author": "Simplejack615",
+   "description": "Sanic Da Hedgehog",
+   "version": "",
+   "revision": 1,
+   "date": "2025-06-28",
+   "category": "assets",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/603379"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1467052",
+    "size": 734941,
+    "sha256": null,
+    "md5": "77007694414c8a04b9b7bb41c64b3d8a",
+    "root": ""
+   },
+   "mod": {
+    "folder": "SonicOverMario",
+    "map": [
+     {
+      "from": "Sonic over Mario/Sonic_over_Mario/Mario",
+      "to": "/"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own); without its optional alternative animations",
+    "gamebanana": {
+     "mod": 603379,
+     "file": 1467052
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
+  },
+  {
+   "id": "stanley-in-nsmb-wii",
+   "name": "Stanley in NSMB Wii",
+   "author": "Simplejack615",
+   "description": "Every copy of NSMB Wii is personalized",
+   "version": "",
+   "revision": 1,
+   "date": "2025-08-02",
+   "category": "assets",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/610959"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1489261",
+    "size": 1354717,
+    "sha256": null,
+    "md5": "7bb57ee167ec85b56b221d7c48985ce2",
+    "root": ""
+   },
+   "mod": {
+    "folder": "StanleyInNSMBW",
+    "map": [
+     {
+      "from": "Stanley in NSMBW/Stanley in NSMBW/Mario",
+      "to": "/"
+     },
+     {
+      "from": "Stanley in NSMBW/Stanley in NSMBW/Luigi",
+      "to": "/"
+     },
+     {
+      "from": "Stanley in NSMBW/Stanley in NSMBW/Toads",
+      "to": "/"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own); Mario, Luigi and the Toads in one",
+    "gamebanana": {
+     "mod": 610959,
+     "file": 1489261
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
   },
   {
    "id": "starlight-adventure",
@@ -7805,6 +8454,55 @@
    ]
   },
   {
+   "id": "super-mario-recrafted-worlds",
+   "name": "Super Mario: Recrafted Worlds",
+   "author": "cool_man5467",
+   "description": "Super Mario: Recrafted Worlds",
+   "version": "2.0.1",
+   "revision": 1,
+   "date": "2025-11-26",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/627183"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1569176",
+    "size": 52599805,
+    "sha256": null,
+    "md5": "dbe6de3f2054a2e0aea073ea16cafe7b",
+    "root": ""
+   },
+   "mod": {
+    "folder": "SMRW",
+    "map": [
+     {
+      "from": "SMRW",
+      "to": "/"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own); its *_backup folders are left out",
+    "gamebanana": {
+     "mod": 627183,
+     "file": 1569176
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
+  },
+  {
    "id": "super-mario-seasons",
    "name": "Super Mario: SEASONS",
    "author": "PurpleStuff",
@@ -7825,6 +8523,154 @@
     "path": "icons/super-mario-seasons.png",
     "sha256": "be086d1ec07e366ca4b927bd084b33ce836c1827ce5c1b1f6e2c9a2e28fdf0ce"
    }
+  },
+  {
+   "id": "super-penguin-bros-mod",
+   "name": "Super Penguin Bros Mod",
+   "author": "Wergtum",
+   "description": "Christmas Special",
+   "version": "",
+   "revision": 1,
+   "date": "2021-06-23",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/298197"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/598363",
+    "size": 317196699,
+    "sha256": null,
+    "md5": "1db22632de54e25b427ee14ab327afd5",
+    "root": ""
+   },
+   "mod": {
+    "folder": "SuperPenguinBros",
+    "map": [
+     {
+      "from": "Super Penguin Bros/files",
+      "to": "/"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own); an extracted disc: its main.dol is not used",
+    "gamebanana": {
+     "mod": 298197,
+     "file": 598363
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
+  },
+  {
+   "id": "super-wario-bros-wii",
+   "name": "Super wario bros wii",
+   "author": "Monksean4",
+   "description": "",
+   "version": "2",
+   "revision": 1,
+   "date": "2023-12-07",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/482912"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1098680",
+    "size": 316986827,
+    "sha256": null,
+    "md5": "9b8a1c305ed5e30caadfb3664b699785",
+    "root": ""
+   },
+   "mod": {
+    "folder": "WaluigiWarioMod",
+    "map": [
+     {
+      "from": "waluigi+wario mod/DATA/files",
+      "to": "/"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own); an extracted disc: its main.dol is not used",
+    "gamebanana": {
+     "mod": 482912,
+     "file": 1098680
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
+  },
+  {
+   "id": "tails-over-mario",
+   "name": "tails over mario",
+   "author": "marioandsonicguy1",
+   "description": "fox boi in nsmbw",
+   "version": "",
+   "revision": 1,
+   "date": "2023-07-11",
+   "category": "assets",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "page": "https://gamebanana.com/mods/455361",
+    "upstream": "https://gamebanana.com/mods/455361",
+    "checked": "2026-12-02"
+   },
+   "download": {
+    "url": "https://github.com/Zement/Patches-Catalog/releases (pending)",
+    "size": 417644,
+    "sha256": null,
+    "root": ""
+   },
+   "mod": {
+    "folder": "TailsOverMario",
+    "map": [
+     {
+      "from": "tails over mario/Mario.arc",
+      "to": "/Object/Mario.arc"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own)",
+    "gamebanana": {
+     "mod": 455361,
+     "file": 1016953
+    },
+    "repacked_from": "tails_over_mario.rar"
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
   },
   {
    "id": "the-curse-of-black-toad-all-regions",
@@ -8093,6 +8939,55 @@
     "path": "icons/toadiko-into-yamato.png",
     "sha256": "679df6729e8a2eebeaf9c836182e2dc3bc47376bdbbcf7e8344a9f4b419d2730"
    }
+  },
+  {
+   "id": "trash-mario-wii",
+   "name": "trash mario wii",
+   "author": "supermariogalaxy7243",
+   "description": "trash mario wii",
+   "version": "0.0.5",
+   "revision": 1,
+   "date": "2026-05-03",
+   "category": "mod",
+   "length": null,
+   "source": {
+    "type": "hosted",
+    "host": "gamebanana",
+    "page": "https://gamebanana.com/mods/659705"
+   },
+   "download": {
+    "url": "https://gamebanana.com/dl/1692223",
+    "size": 707222303,
+    "sha256": null,
+    "md5": "9d14b28f6320c46b56143cd2a75252e4",
+    "root": ""
+   },
+   "mod": {
+    "folder": "TrashMarioWii",
+    "map": [
+     {
+      "from": "trash mario wii/DATA/files",
+      "to": "/"
+     }
+    ]
+   },
+   "definition": {
+    "type": "generated"
+   },
+   "base": "retail",
+   "requires": [],
+   "metadata": {
+    "found_by": "E-c2.0 GameBanana category 4392",
+    "layout": "mapped by the catalog (no XML of its own); an extracted disc: its main.dol is not used",
+    "gamebanana": {
+     "mod": 659705,
+     "file": 1692223
+    }
+   },
+   "listed": [
+    "gamebanana"
+   ],
+   "reginald": "0.96.7"
   },
   {
    "id": "trickier-wii",
