@@ -5,17 +5,17 @@
  "description": "A modern base for New Super Mario Bros. Wii custom code",
  "version": "9933e8a",
  "revision": 1,
- "date": "2026-12-13",
+ "date": "2026-12-17",
  "category": "base",
  "length": null,
  "source": {
   "type": "linked-source",
   "repo": "PropelParts-org/PropelParts",
-  "commit": "ab0a913c768722243b8c822ea5f5e57a7d299747",
+  "commit": "1b875dce9e1a6025f3753f2776a48ff82b1e8e3d",
   "tag": null
  },
  "download": {
-  "url": "https://github.com/PropelParts-org/PropelParts/archive/ab0a913c768722243b8c822ea5f5e57a7d299747.zip",
+  "url": "https://github.com/PropelParts-org/PropelParts/archive/1b875dce9e1a6025f3753f2776a48ff82b1e8e3d.zip",
   "size": null,
   "sha256": null,
   "root": "*"
